@@ -1,5 +1,7 @@
 # 채용 공고 기반 이력서 갭 분석 & 면접 대비 팀
 
+**코드:** https://github.com/benjy89a/my-agent-team · **데모:** https://my-agent-team-ten.vercel.app (왼쪽에서 "저장된 비교 결과"를 고르면 실행 없이 결과를 볼 수 있다)
+
 ## 1. 만든 것
 
 ### 주제
