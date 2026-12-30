@@ -1,0 +1,26 @@
+# Vercel 배포용 설정. 로컬 설치는 requirements.txt 를 쓴다. 패키지를 바꾸면 두 파일을 함께 고치고 `uv lock`을 다시 실행한다.
+[project]
+name = "my-agent-team"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.0",
+    "langchain-openai>=1.0",
+    "langgraph>=1.0",
+    "pydantic>=2.0",
+    "python-dotenv>=1.0",
+    "ddgs>=9.0",
+    "trafilatura>=2.0",
+    "httpx>=0.27",
+    "streamlit>=1.69",
+    "pandas>=2.0",
+    "altair>=5.0",
+]
+
+[tool.uv]
+package = false
+# Vercel 함수는 500MB 까지다. 화면에서 쓰지 않는 지도 패키지를 뺀다.
+override-dependencies = ["pydeck ; sys_platform == 'never'"]
+
+[tool.vercel]
+entrypoint = "server:app"

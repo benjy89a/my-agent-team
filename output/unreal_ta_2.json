@@ -1,0 +1,1068 @@
+{
+ "input": "unreal_ta",
+ "run": 2,
+ "model": "gpt-5.6-terra",
+ "inject_fake": false,
+ "team": {
+  "lines": {
+   "1": "# [가상 공고] 애니메이션 테크니컬 아티스트 (언리얼 엔진 액션 RPG)",
+   "2": "## 담당 업무",
+   "3": "- 캐릭터 리그 제작과 애니메이션 파이프라인 관리",
+   "4": "- 애니메이터를 위한 Maya·Unreal 툴 개발과 유지 보수",
+   "5": "## 자격 요건",
+   "6": "- 게임 또는 영상 분야 캐릭터 리깅 실무 경력 3년 이상",
+   "7": "- Maya Python(cmds, PyMEL, OpenMaya) 기반 리깅·애니메이션 툴 개발 경험",
+   "8": "- Unreal Engine 애니메이션 시스템(Animation Blueprint, Control Rig, State Machine) 활용 경험",
+   "9": "- 실시간 렌더링 환경에서 본 개수, 스킨 인플루언스, LOD를 최적화한 경험",
+   "10": "## 우대 사항",
+   "11": "- 모션 캡처 데이터 정리와 리타기팅 경험",
+   "12": "- Chaos Cloth 등 실시간 의상·헤어 시뮬레이션 경험",
+   "13": "- C++ 또는 Blueprint로 엔진 툴을 제작한 경험",
+   "14": "- 아티스트 대상 툴 문서화와 교육 경험"
+  },
+  "resume": "# 이력서 (가상 인물)\n이름: [이름]\n이메일: [이메일]\n연락처: [전화번호]\n\n## 소개\n영화·시리즈 VFX 회사에서 6년간 크리처와 디지털 더블의 리깅과 CFX를 담당했습니다. 게임 회사의 애니메이션 TA로 전직을 희망합니다.\n\n## 경력\n### 가상VFX스튜디오 A | 리깅 & CFX 아티스트 | 2022.03 ~ 현재\n- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작\n- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축\n- Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료\n- 사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행\n\n### 가상VFX스튜디오 B | 주니어 리깅 아티스트 | 2020.01 ~ 2022.02\n- TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업\n- 리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성\n\n## 개인 프로젝트\n- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)\n\n## 기술\nMaya, Houdini, Python, PyMEL, OpenMaya, Vellum, nCloth, ShotGrid\n",
+  "inject_fake": false,
+  "plan": [
+   {
+    "title": "캐릭터 리깅 실무 경력",
+    "jd_ids": [
+     6
+    ],
+    "brief": "후보자의 게임·영상 분야 캐릭터 리깅 실무 경력을 대조한다. 재직/프로젝트 기간, 맡은 리깅 범위(캐릭터·페이셜 등), 사용 툴과 실제 산출물을 이력서·포트폴리오에서 검색한다."
+   },
+   {
+    "title": "Maya Python 툴 개발 및 아티스트 지원 경험",
+    "jd_ids": [
+     7,
+     14
+    ],
+    "brief": "Maya Python 기반 리깅·애니메이션 툴 개발 경험과 아티스트 대상 문서화·교육 경험을 함께 대조한다. cmds·PyMEL·OpenMaya 사용 근거, 개발한 툴의 목적·사용자·유지보수 내용, 매뉴얼·교육자료·온보딩·사용자 지원 사례를 검색한다."
+   },
+   {
+    "title": "Unreal 애니메이션 시스템 및 엔진 툴 제작",
+    "jd_ids": [
+     8,
+     13
+    ],
+    "brief": "Unreal Engine 애니메이션 시스템 활용 경험과 C++ 또는 Blueprint 엔진 툴 제작 경험을 대조한다. Animation Blueprint, Control Rig, State Machine 각각의 적용 사례를 찾고, C++/Blueprint로 만든 툴의 기능·사용 맥락·엔진 연동 내용을 검색한다."
+   },
+   {
+    "title": "실시간 캐릭터 최적화",
+    "jd_ids": [
+     9
+    ],
+    "brief": "실시간 렌더링 환경에서 본 개수, 스킨 인플루언스, LOD를 최적화한 경험을 대조한다. 대상 플랫폼·엔진, 최적화 전후의 기준이나 성능 지표, 본/웨이트/LOD 각각에 대해 수행한 작업과 검증 방법을 검색한다."
+   },
+   {
+    "title": "모션 캡처 정리 및 리타기팅",
+    "jd_ids": [
+     11
+    ],
+    "brief": "모션 캡처 데이터 정리와 리타기팅 경험을 대조한다. 사용한 소스 데이터와 툴, 클린업·보정·루프 처리 등의 정리 작업, 서로 다른 스켈레톤/캐릭터 간 리타기팅 사례 및 결과물을 검색한다."
+   },
+   {
+    "title": "실시간 의상·헤어 시뮬레이션",
+    "jd_ids": [
+     12
+    ],
+    "brief": "Chaos Cloth 등을 포함한 실시간 의상·헤어 시뮬레이션 경험을 대조한다. 사용한 솔루션, 의상 또는 헤어 세팅 범위, 충돌·물성·성능 관련 조정, Unreal 등 런타임 환경에서의 적용 사례를 검색한다."
+   }
+  ],
+  "todo": [],
+  "round": 1,
+  "works": [
+   {
+    "findings": [
+     {
+      "jd_id": 6,
+      "verdict": "충족",
+      "evidence": [
+       "영화·시리즈 VFX 회사에서 6년간 크리처와 디지털 더블의 리깅과 CFX를 담당했습니다.",
+       "### 가상VFX스튜디오 A | 리깅 & CFX 아티스트 | 2022.03 ~ 현재",
+       "- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작",
+       "### 가상VFX스튜디오 B | 주니어 리깅 아티스트 | 2020.01 ~ 2022.02",
+       "- TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업",
+       "Maya, Houdini, Python, PyMEL, OpenMaya, Vellum, nCloth, ShotGrid"
+      ],
+      "transfer": "영화·시리즈 VFX의 캐릭터 리깅 실무가 6년으로 명시되어 있고, 장편 영화에서 바디·페이셜 리그를 실제 제작했다. 게임 실무 경력은 아니지만 JD의 ‘게임 또는 영상’ 조건에서 영상 분야 캐릭터 리깅 경력 3년 이상을 직접 충족한다. 다만 오프라인 렌더용 VFX 리그는 고품질 변형과 샷 단위 요구에 맞추는 반면, 게임의 실시간 리그는 엔진 실행 성능·런타임 제약을 함께 고려한다는 차이는 별도로 보완해야 한다.",
+      "gap": "영상 VFX 리깅 경력은 충분하나, 이력서상 게임 상용 프로젝트에서의 캐릭터 리깅 경력이나 실시간 엔진 제약을 반영한 리그 산출물은 확인되지 않는다.",
+      "action": "4주 안에 UE5 개인 프로젝트의 이족 보행 캐릭터 1종을 대상으로 바디 컨트롤·페이셜 컨트롤·스키닝·corrective blendshape가 포함된 리그 데모를 제작하고, 리그 컨트롤 시연 영상 1개(3분 이내), 애니메이션 재생 영상 1개, 리그 구성 문서 1개를 포트폴리오에 게시한다. 문서에는 본인의 오프라인 VFX 리그와 실시간 엔진용 리그의 제약 차이를 최소 3개 항목으로 비교해 명시한다.",
+      "questions": [
+       {
+        "question": "장편 영화 3편의 14종 캐릭터에서 본인이 직접 제작한 바디·페이셜 리그의 범위와, 변형 품질을 검수한 방식을 구체적으로 설명해 주세요.",
+        "answer_guide": "장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그를 제작한 사실을 중심으로 설명한다. TV 시리즈에서 수행한 스키닝 및 보조 변형(corrective blendshape) 작업도 함께 제시해 변형 작업 경험을 뒷받침한다."
+       },
+       {
+        "question": "VFX 오프라인 렌더용 리그 경험은 충분한데, 게임 런타임 환경의 성능·제약을 반영해 리그를 제작한 상용 경험은 무엇인가요?",
+        "answer_guide": "상용 게임 리깅 경험은 이력서에 없음을 명확히 밝힌다. 대신 Unreal Engine 5 개인 학습에서 Control Rig로 이족 보행 캐릭터 컨트롤을 만들고 걷기·달리기 State Machine을 구성한 경험을 제시한다. 오프라인 VFX와 실시간 엔진의 차이를 인지하고, 실시간용 산출물로 보완 중이라는 방향으로 답한다."
+       }
+      ],
+      "sources": []
+     }
+    ],
+    "queries": [],
+    "found": [],
+    "error": "",
+    "idx": 0,
+    "round": 1,
+    "start": 1798597036.2468822,
+    "end": 1798597049.0143657,
+    "tokens": 2192
+   },
+   {
+    "findings": [
+     {
+      "jd_id": 7,
+      "verdict": "충족",
+      "evidence": [
+       "- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축",
+       "- 리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성",
+       "Maya, Houdini, Python, PyMEL, OpenMaya, Vellum, nCloth, ShotGrid"
+      ],
+      "transfer": "VFX 오프라인 렌더 파이프라인에서 Maya 안의 리깅 제작·검수 반복 작업을 자동화한 직접 경험이다. 게임 애니메이션 TA에서도 DCC(Maya) 단계의 리그·애니메이션 제작 도구와 검증 도구로 이어질 수 있다. 다만 오프라인 렌더용 리그 제작 자동화는 런타임 제약, 프레임 예산, 엔진 데이터 검증을 함께 다루는 실시간 엔진 툴과 목적 및 검증 기준이 다르다.",
+      "gap": "cmds 사용은 이력서에 명시되어 있지 않으며, 툴의 배포 방식·버전 관리·버그 수정 등 유지보수 경험, 애니메이션 작업 자체를 지원한 Maya 툴의 사례도 확인되지 않는다.",
+      "action": "4주 안에 maya.cmds를 포함해 PyMEL·OpenMaya를 역할별로 사용한 애니메이션 리그 사전검수·베이크 보조 Maya 툴 1개를 Git 저장소에 공개한다. 설치 절차, 3개 이상 검증 규칙, 오류 메시지 5개 이상, 샘플 씬 2개, 실행 전후 처리시간 측정 1건을 README와 릴리스 노트에 남긴다.",
+      "questions": [
+       {
+        "question": "모듈형 오토 리깅 툴에서 PyMEL과 OpenMaya를 각각 어떤 작업에 사용했고, 10일에서 4일로 줄인 측정 기준은 무엇이었나요?",
+        "answer_guide": "장편 영화 3편의 크리처와 디지털 더블 캐릭터 14종 바디·페이셜 리그 제작 맥락에서, 이력서에 기재된 PyMEL·OpenMaya 기반 모듈형 오토 리깅 툴과 캐릭터당 제작 기간 10일→4일이라는 사실을 중심으로 설명한다. 이력서에 없는 구현 세부사항은 단정하지 않는다."
+       },
+       {
+        "question": "cmds 사용 및 툴 배포 후 버그 대응·버전 관리 경험이 명시되지 않았는데, 게임 팀의 실시간 파이프라인용 도구를 어떻게 안정적으로 운영하겠습니까?",
+        "answer_guide": "이력서상 Maya Python 검수 스크립트와 사내 리깅 툴 문서 작성 경험까지만 근거로 제시한다. 오프라인 VFX 리깅 툴과 실시간 엔진 툴은 검증 기준이 다름을 인정하고, cmds 기반 샘플 툴·문서·테스트 씬·릴리스 노트를 결과물로 보완하겠다고 답한다."
+       }
+      ],
+      "sources": [
+       "https://help.autodesk.com/cloudhelp/2022/ENU/Maya-SDK/Maya-Python-API/Maya-Python-API-1-0/Using-the-Maya-Python-API.html",
+       "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/PyMel/index.html"
+      ]
+     },
+     {
+      "jd_id": 14,
+      "verdict": "충족",
+      "evidence": [
+       "- 사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행"
+      ],
+      "transfer": "리깅 툴의 실제 사용자였던 애니메이터를 대상으로 사용 문서와 정기 교육을 제공한 직접 경험이다. 게임 애니메이션 TA에서도 아티스트가 DCC·엔진 툴을 올바르게 사용하도록 온보딩과 워크플로 교육을 설계하는 기반이 된다. 다만 VFX의 오프라인 렌더 제작 툴 교육 경험이므로, 실시간 엔진에서는 임포트·런타임 검증·성능 제약까지 포함한 교육으로 확장해야 한다.",
+      "gap": "문서의 구성·갱신 주기·버전 관리, 신규 입사자 온보딩, 교육 후 숙련도 측정, 상시 사용자 지원 또는 피드백 반영 사례는 이력서에서 확인되지 않는다.",
+      "action": "3주 안에 앞서 제작한 Maya 툴을 대상으로 설치·빠른 시작·오류 해결·FAQ를 포함한 사용자 가이드 1개와 20분 교육 영상 1개를 만든다. 신규 사용자 3명에게 테스트를 받아 설치 성공률 100%, 핵심 작업 완료율 80% 이상, 피드백 10건 이상을 기록하고 개정 이력 1회 이상을 남긴다.",
+      "questions": [
+       {
+        "question": "애니메이터 20명을 대상으로 한 분기별 교육에서 어떤 사용 문서를 만들었고, 교육 중 반복적으로 해결한 문제는 무엇이었나요?",
+        "answer_guide": "사내 리깅 툴 사용 문서를 작성했고 애니메이터 20명을 대상으로 분기별 교육을 진행했다는 이력서 사실을 중심으로 설명한다. 문서 목차나 특정 문의 사례는 이력서에 없으므로 추정해 말하지 않는다."
+       },
+       {
+        "question": "문서 갱신, 온보딩 성과 측정, 실시간 엔진의 런타임·성능 제약 교육 사례가 보이지 않는데 어떻게 보완하겠습니까?",
+        "answer_guide": "VFX 오프라인 렌더용 제작 툴 교육과 게임 실시간 워크플로 교육의 차이를 인정한다. 설치·오류 해결·FAQ 문서, 짧은 교육 영상, 사용자 테스트 완료율 및 피드백·개정 이력으로 보완하겠다는 계획을 제시한다."
+       }
+      ],
+      "sources": [
+       "https://help.autodesk.com/cloudhelp/2025/ENU/Maya-GettingStarted/files/GUID-4191EE54-4500-4FFC-BF29-BA6C1EAD9F58.htm"
+      ]
+     }
+    ],
+    "queries": [
+     "Autodesk Maya Python cmds PyMEL OpenMaya API documentation",
+     "Maya tool documentation artist onboarding best practices user guide training"
+    ],
+    "found": [
+     "https://download.autodesk.com/global/docs/maya2012/en_us/PyMel/tutorial.html",
+     "https://download.autodesk.com/global/docs/maya2012/en_us/files/guid-2aa5efce-53b1-46a0-8e43-4cd0b2c72fb-5325.htm",
+     "https://help.autodesk.com/cloudhelp/2022/ENU/Maya-SDK/Maya-Python-API/Maya-Python-API-1-0/Using-the-Maya-Python-API.html",
+     "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/PyMel/index.html",
+     "https://help.autodesk.com/cloudhelp/2025/ENU/Maya-GettingStarted/files/GUID-4191EE54-4500-4FFC-BF29-BA6C1EAD9F58.htm",
+     "https://help.autodesk.com/view/MAYAUL/2026/ENU/",
+     "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Learning-Resources-and-Tutorials-for-Maya.html",
+     "https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/lC3jaffqnWFyQoLPEPm7n.html"
+    ],
+    "error": "",
+    "idx": 1,
+    "round": 1,
+    "start": 1798597036.256908,
+    "end": 1798597067.435286,
+    "tokens": 6262
+   },
+   {
+    "findings": [
+     {
+      "jd_id": 8,
+      "verdict": "전환 가능",
+      "evidence": [
+       "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+      ],
+      "transfer": "개인 프로젝트에서 Control Rig 적용과 걷기·달리기 State Machine 구성을 직접 수행했다. 다만 이력서에는 Animation Blueprint를 명시하거나, Control Rig를 Animation Blueprint의 Anim Graph에 연결한 사례가 없다. VFX의 오프라인 렌더용 리그·CFX 경험은 컨트롤 구조와 변형 품질의 기반이 되지만, 게임에서는 프레임 예산과 게임플레이 입력·상태 전이에 맞춰 실시간으로 평가되는 Animation Blueprint를 별도로 설계·검증해야 한다.",
+      "gap": "Animation Blueprint 활용 사례가 없고, State Machine도 ‘간단한 걷기·달리기’ 수준으로만 기재되어 있다. 전이 조건, Blend Space, 게임플레이 변수 연동, 실시간 성능 측정 및 Animation Blueprint 안에서의 Control Rig 연동 근거가 없다.",
+      "action": "2주 안에 UE5 샘플 이족 캐릭터로 Animation Blueprint 1개를 만들고, Idle/Walk/Run 3개 상태·최소 4개 전이·Speed 변수 기반 블렌딩을 구성한다. 기존 Control Rig를 Anim Graph에 연결해 발 접지 보정 1개를 구현하고, 60초 플레이 영상과 Animation Blueprint/Control Rig 그래프 캡처 3장을 포트폴리오에 남긴다.",
+      "questions": [
+       {
+        "question": "개인 프로젝트에서 Control Rig 컨트롤과 걷기·달리기 State Machine을 어떤 구조로 만들었고, 각 상태는 어떤 조건으로 전이했습니까?",
+        "answer_guide": "‘Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성’한 범위 안에서, 실제로 만든 컨트롤과 걷기·달리기 상태 구성 과정을 구체적으로 설명한다. 이력서에 없는 Blend Space·발 접지·게임플레이 코드 연동은 했다고 말하지 않는다."
+       },
+       {
+        "question": "Animation Blueprint를 실무에서 사용한 기록이 없는데, 오프라인 VFX 리그를 실시간 애니메이션 시스템으로 옮길 때 무엇이 달라진다고 보며 어떻게 검증하겠습니까?",
+        "answer_guide": "VFX에서 바디·페이셜 리그와 시뮬레이션을 제작한 경험을 기반으로, 오프라인 렌더에서는 샷 품질과 반복 수정에 초점을 둔 반면 실시간 엔진에서는 런타임 평가, 프레임 예산, 입력에 따른 상태 전이를 확인해야 한다고 설명한다. Animation Blueprint 연동 실무 경험은 없음을 분명히 하고 개인 프로젝트 보완 계획을 제시한다."
+       }
+      ],
+      "sources": [
+       "https://dev.epicgames.com/documentation/unreal-engine/state-machines-in-unreal-engine",
+       "https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-animation-blueprints-in-unreal-engine"
+      ]
+     },
+     {
+      "jd_id": 13,
+      "verdict": "전환 가능",
+      "evidence": [
+       "- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축",
+       "- 리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성"
+      ],
+      "transfer": "PyMEL·OpenMaya 기반 오토 리깅 툴과 Maya Python 검수 자동화는 반복 작업을 도구화하고 DCC 애플리케이션 API에 연동한 직접 경험이다. 이는 Unreal의 Blueprint 또는 C++로 에디터·파이프라인 도구를 만드는 데 필요한 문제 정의, 자동화, 사용자 워크플로 설계 역량으로 이어질 수 있다. 그러나 Maya용 도구는 오프라인 VFX 제작 파이프라인에서 동작하며, Unreal 엔진 에셋·에디터·런타임과 연동되는 C++/Blueprint 툴 경험과는 다르다.",
+      "gap": "이력서에는 C++ 또는 Blueprint로 만든 결과물, Unreal Editor/에셋/런타임 연동, 툴의 사용자·기능·배포 방식이 없다. Control Rig 개인 프로젝트도 엔진 툴을 제작했다는 근거는 아니다.",
+      "action": "6주 안에 Blueprint Editor Utility Widget 1개 또는 C++ Editor 플러그인 1개를 제작해, Skeletal Mesh 20개를 대상으로 본 이름 규칙·필수 소켓·LOD 존재 여부를 일괄 검사하고 CSV 결과를 출력한다. 에디터 탭 실행 영상 2분, 검사 대상 20개와 통과/실패 건수가 보이는 CSV, 소스 저장소 링크를 포트폴리오에 남긴다.",
+      "questions": [
+       {
+        "question": "PyMEL·OpenMaya로 만든 모듈형 오토 리깅 툴은 어떤 사용자가 어느 단계에서 사용했고, 어떤 입력을 받아 어떤 결과를 만들었습니까?",
+        "answer_guide": "‘모듈형 오토 리깅 툴’을 개발했고 캐릭터당 리그 제작 기간을 ‘10일에서 4일로 단축’한 사실, 그리고 사내 리깅 툴 문서 작성·애니메이터 20명 대상 교육 경험을 중심으로 기능, 사용 맥락, 효과를 설명한다. 이력서에 없는 UI·배포 구조·Unreal 연동은 추정하지 않는다."
+       },
+       {
+        "question": "C++ 또는 Blueprint로 Unreal 엔진 툴을 만든 경험이 없는데, Maya 자동화 경험만으로 Unreal 에디터 도구의 자산 연동과 실시간 제약을 어떻게 보완하겠습니까?",
+        "answer_guide": "C++/Blueprint 기반 Unreal 툴 제작 경험은 없다고 명확히 답한다. Maya Python으로 리그 검수 자동화를 작성한 경험을 출발점으로 삼되, Unreal에서는 Editor Utility Widget 또는 C++ 플러그인으로 Skeletal Mesh 검수 결과를 남기는 결과물 중심 학습 계획을 제시한다. 오프라인 VFX 도구와 달리 엔진 에셋·에디터 워크플로 및 실시간 사용 맥락을 검증해야 함을 언급한다."
+       }
+      ],
+      "sources": [
+       "https://dev.epicgames.com/documentation/unreal-engine/editor-utility-widgets-in-unreal-engine?lang=en-US",
+       "https://dev.epicgames.com/community/learning/tutorials/owYv/unreal-engine-getting-started-with-editor-utility-blueprints"
+      ]
+     }
+    ],
+    "queries": [
+     "Unreal Engine Animation Blueprint State Machine Control Rig documentation",
+     "Unreal Engine Blueprint editor utility widget tools documentation"
+    ],
+    "found": [
+     "https://dev.epicgames.com/community/learning/tutorials/owYv/unreal-engine-getting-started-with-editor-utility-blueprints",
+     "https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-animation-blueprints-in-unreal-engine",
+     "https://dev.epicgames.com/documentation/unreal-engine/editor-utility-widgets-in-unreal-engine?lang=en-US",
+     "https://dev.epicgames.com/documentation/unreal-engine/state-machines-in-unreal-engine",
+     "https://forums.unrealengine.com/t/how-can-i-use-a-control-rig-in-both-a-blueprint-and-an-animation-blueprint/1367112",
+     "https://microsoft.github.io/MixedReality-UXTools-Unreal/Docs/Utilities.html",
+     "https://www.unrealengine.com/tech-blog/learn-how-to-create-a-character-animation-rig-with-unreal-engine-s-new-control-rig-mannequin-sample",
+     "https://www.youtube.com/watch?v=iFM1mFD_LJE"
+    ],
+    "error": "",
+    "idx": 2,
+    "round": 1,
+    "start": 1798597036.265412,
+    "end": 1798597073.0794263,
+    "tokens": 7208
+   },
+   {
+    "findings": [
+     {
+      "jd_id": 9,
+      "verdict": "전환 가능",
+      "evidence": [
+       "- TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업",
+       "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+      ],
+      "transfer": "VFX에서 수행한 스키닝은 본과 웨이트가 변형 품질에 미치는 영향을 다룬 인접 실무 경험이며, UE5 개인 프로젝트는 실시간 엔진에서 스켈레탈 캐릭터를 구동해 본 경험이다. 다만 오프라인 렌더용 리그는 변형 품질과 샷 작업을 우선할 수 있는 반면, 실시간 환경에서는 LOD별 활성 본·스킨 인플루언스·섹션/청크가 런타임 스키닝 및 드로우콜 비용에 영향을 주므로 별도 예산 설정과 프로파일링 검증이 필요하다.",
+      "gap": "이력서에는 대상 플랫폼, 본 개수 감축, 버텍스당 스킨 인플루언스 제한, LOD 생성·본 제거 작업이 없다. 또한 최적화 전후의 본/인플루언스/LOD 기준값, 프레임 시간·GPU 비용 등의 성능 지표와 Unreal에서의 검증 방법도 없다.",
+      "action": "2주 안에 UE5 샘플 이족 캐릭터 1종으로 PC 타깃 최적화 포트폴리오를 만든다. LOD 0~3 각각의 활성 본 수, 최대 스킨 인플루언스, 삼각형 수, LOD 전환 Screen Size를 표로 기록하고, LOD별 본 제거와 웨이트 정리 후 걷기·달리기·극단 포즈에서 변형을 캡처한다. 같은 카메라 거리와 캐릭터 20체 배치 조건에서 변경 전후 `ProfileGPU` 및 `stat GPUSkinCache` 결과를 캡처해 GPU skinning 관련 시간과 프레임 시간을 수치로 비교하며, 목표는 최대 인플루언스 8 이하 및 측정 GPU 비용 15% 이상 절감으로 설정한다.",
+      "questions": [
+       {
+        "question": "TV 시리즈 캐릭터 스키닝 작업에서 어떤 관절의 웨이트와 corrective blendshape를 어떤 기준으로 검수했고, 문제가 발견되면 어떻게 수정했습니까?",
+        "answer_guide": "이력서에 있는 “TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업”을 중심으로, 실제로 담당한 변형 검수·수정 범위만 설명한다. 실시간 최적화 수치나 엔진 검증을 수행했다고 확대하지 않는다."
+       },
+       {
+        "question": "UE5 개인 프로젝트에서 본 개수, 버텍스당 스킨 인플루언스, LOD별 본 제거를 최적화한 수치와 `ProfileGPU` 같은 검증 결과를 제시할 수 있습니까?",
+        "answer_guide": "이력서상 UE5 프로젝트는 Control Rig와 걷기·달리기 State Machine 구성까지이므로, 최적화·프로파일링 실적은 없었다고 명확히 답한다. 대신 스키닝 실무와 UE5 기초 경험을 바탕으로 포트폴리오 보완 과제에서 LOD별 수치 및 성능 캡처를 만들 계획을 설명한다."
+       }
+      ],
+      "sources": [
+       "https://dev.epicgames.com/documentation/unreal-engine/skeletal-mesh-lods-in-unreal-engine?lang=en-US",
+       "https://dev.epicgames.com/documentation/unreal-engine/skeletal-mesh-rendering-paths-in-unreal-engine"
+      ]
+     }
+    ],
+    "queries": [
+     "Unreal Engine skeletal mesh LOD bone reduction skin weight influences documentation",
+     "Unreal Engine skeletal mesh performance profiling bone influences LOD validation documentation"
+    ],
+    "found": [
+     "https://dev.epicgames.com/documentation/en-us/unreal-engine/skeletal-mesh-reduction-tool?application_version=4.27",
+     "https://dev.epicgames.com/documentation/unreal-engine/skeletal-mesh-editor-in-unreal-engine",
+     "https://dev.epicgames.com/documentation/unreal-engine/skeletal-mesh-lods-in-unreal-engine?lang=en-US",
+     "https://dev.epicgames.com/documentation/unreal-engine/skeletal-mesh-rendering-paths-in-unreal-engine?lang=en-US",
+     "https://dev.epicgames.com/documentation/unreal-engine/skin-weight-profiles-in-unreal-engine?lang=en-US",
+     "https://forums.unrealengine.com/t/community-tutorial-skeletal-mesh-cost-in-unreal-lod-by-lod-bones-influences-morph-targets-and-the-skin-cache/2889995",
+     "https://forums.unrealengine.com/t/skeletal-mesh-optimization/1269788"
+    ],
+    "error": "",
+    "idx": 3,
+    "round": 1,
+    "start": 1798597036.2795913,
+    "end": 1798597056.4692004,
+    "tokens": 6074
+   },
+   {
+    "findings": [
+     {
+      "jd_id": 11,
+      "verdict": "부족",
+      "evidence": [],
+      "transfer": "",
+      "gap": "이력서에는 모션 캡처의 소스 데이터(예: FBX/BVH) 반입, 노이즈·발 미끄러짐·관절 회전 등의 클린업/보정, 루프 처리, 그리고 서로 다른 스켈레톤 또는 캐릭터 사이의 리타기팅을 수행한 사례와 결과물이 없다. Control Rig와 State Machine 개인 학습은 런타임 애니메이션 제어의 기초이지만, 모캡 정리·리타기팅 경험의 인접 실무 근거로는 충분하지 않다.",
+      "action": "4주 안에 공개 모션 캡처 FBX 클립 3개를 Maya에서 클린업(발 접지·루트 이동·관절 회전 보정)하고, 2개 캐릭터 스켈레톤으로 리타기팅한 뒤 UE5에서 걷기/달리기 루프 상태 머신으로 재생하는 데모를 제작한다. 전후 비교 영상 3개, 루프 오차(시작·끝 프레임의 루트 위치/회전 차이) 1cm·1° 이하를 기록한 작업 노트, 소스·타깃 스켈레톤 맵 문서를 포트폴리오에 남긴다.",
+      "questions": [
+       {
+        "question": "모션 캡처 클립을 어떤 소스 형식으로 받아 어떤 문제를 클린업했고, 최종 캐릭터에 적용하기까지의 과정을 설명해 주세요.",
+        "answer_guide": "이력서에는 모션 캡처 클린업 또는 리타기팅 수행 사실이 없으므로, 수행했다고 답하지 않는다. 대신 개인 프로젝트에서 한 범위인 “Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)”을 명확히 구분하고, 보완 프로젝트의 실제 결과물로 답변을 준비한다."
+       },
+       {
+        "question": "서로 다른 비율과 본 구조를 가진 캐릭터로 리타기팅할 때 발 미끄러짐, 루트 모션, 루프 불연속을 어떻게 검증하고 보정하겠습니까?",
+        "answer_guide": "이력서상 직접 리타기팅 사례는 없다. 영화·시리즈 VFX 리깅/CFX 경험을 모캡 실무 경험으로 과장하지 말고, 리그 제작 및 스키닝 경험과 UE5 Control Rig·State Machine 개인 학습을 바탕으로 보완 결과물에서 검증한 수치와 작업 노트를 제시하는 방식으로 준비한다."
+       }
+      ],
+      "sources": []
+     }
+    ],
+    "queries": [],
+    "found": [],
+    "error": "",
+    "idx": 4,
+    "round": 1,
+    "start": 1798597036.288096,
+    "end": 1798597046.6834333,
+    "tokens": 1885
+   },
+   {
+    "findings": [
+     {
+      "jd_id": 12,
+      "verdict": "전환 가능",
+      "evidence": [
+       "- Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료",
+       "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+      ],
+      "transfer": "Vellum·nCloth로 의상·헤어 샷을 완료한 경험은 시뮬레이션 대상과 아티스트 관점의 세팅 경험으로 이어질 수 있고, UE5 개인 프로젝트는 런타임 캐릭터 환경에 대한 기초 진입점이다. 다만 VFX의 오프라인 샷 시뮬레이션은 프레임별 품질과 렌더 결과를 중심으로 반복 계산할 수 있는 반면, Chaos Cloth는 게임 실행 중 제한된 프레임 예산 안에서 충돌·물성·LOD 등을 조정하며 실시간으로 검증해야 한다. 따라서 Chaos Cloth를 직접 사용한 경력으로 말할 수는 없다.",
+      "gap": "Chaos Cloth 또는 다른 실시간 의상·헤어 솔루션 사용, UE 런타임에서의 의상·헤어 세팅, 충돌체·물성 파라미터 조정, 성능 측정·최적화 사례가 이력서에 없다. UE5 경험도 Control Rig와 State Machine에 한정되어 있다.",
+      "action": "4주 안에 UE5 Chaos Cloth 포트폴리오 1개를 만든다. 의상 1벌(망토 또는 스커트)을 Skeletal Mesh에 적용하고, Cloth Paint·충돌체·물성 값을 조정한 전/후 비교 영상 2개와 설정 캡처를 남긴다. 걷기·달리기 State Machine에서 테스트하고, 최소 2개 LOD 또는 품질 설정을 비교해 각 설정의 평균 FPS와 cloth simulation 비용(ms)을 30초 구간에서 기록한다. 헤어는 별도 단정으로 검증하지 말고, 결과물 범위를 의상 Chaos Cloth로 명확히 표기한다.",
+      "questions": [
+       {
+        "question": "Vellum과 nCloth로 완료한 의상·헤어 시뮬레이션 샷 120여 개에서, 의상 또는 헤어의 움직임을 어떤 기준으로 세팅하고 수정했습니까?",
+        "answer_guide": "이력서에 있는 “Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료” 경험 범위에서, 본인이 맡은 샷 작업과 수정 기준을 사실대로 설명한다. 이력서에 없는 Chaos Cloth 사용 경험이나 런타임 성능 수치를 덧붙이지 않는다."
+       },
+       {
+        "question": "오프라인 VFX 시뮬레이션 경험은 있지만 Chaos Cloth의 충돌·물성·성능 조정 실무 사례가 보이지 않는데, 실시간 환경의 프레임 예산 제약을 어떻게 검증하고 보완하겠습니까?",
+        "answer_guide": "오프라인 샷 시뮬레이션과 실시간 런타임의 차이를 인정하고, UE5 Control Rig·State Machine 개인 학습 경험을 바탕으로 Chaos Cloth 결과물을 제작해 걷기·달리기 상태에서 충돌과 품질을 확인하고 FPS·ms를 기록하겠다는 계획으로 답한다. 이미 실무 적용했다는 식으로 답하지 않는다."
+       }
+      ],
+      "sources": [
+       "https://dev.epicgames.com/documentation/unreal-engine/clothing-tool-in-unreal-engine?lang=en-US"
+      ]
+     }
+    ],
+    "queries": [
+     "Unreal Engine Chaos Cloth clothing tool collision performance documentation"
+    ],
+    "found": [
+     "https://dev.epicgames.com/community/learning/tutorials/OPM3/unreal-engine-chaos-cloth-tool-overview",
+     "https://dev.epicgames.com/documentation/unreal-engine/clothing-tool-in-unreal-engine?lang=en-US",
+     "https://forums.unrealengine.com/t/tutorial-chaos-cloth-tool-overview/576661",
+     "https://forums.unrealengine.com/t/tutorial-chaos-cloth-updates-5-6/2555686"
+    ],
+    "error": "",
+    "idx": 5,
+    "round": 1,
+    "start": 1798597036.2998085,
+    "end": 1798597055.702079,
+    "tokens": 4569
+   }
+  ],
+  "checks": [],
+  "spans": [
+   {
+    "name": "기획",
+    "start": 1798597028.57033,
+    "end": 1798597036.2448833,
+    "tokens": 1318
+   },
+   {
+    "name": "워커 1",
+    "start": 1798597036.2468822,
+    "end": 1798597049.0143657,
+    "tokens": 2192
+   },
+   {
+    "name": "워커 2",
+    "start": 1798597036.256908,
+    "end": 1798597067.435286,
+    "tokens": 6262
+   },
+   {
+    "name": "워커 3",
+    "start": 1798597036.265412,
+    "end": 1798597073.0794263,
+    "tokens": 7208
+   },
+   {
+    "name": "워커 4",
+    "start": 1798597036.2795913,
+    "end": 1798597056.4692004,
+    "tokens": 6074
+   },
+   {
+    "name": "워커 5",
+    "start": 1798597036.288096,
+    "end": 1798597046.6834333,
+    "tokens": 1885
+   },
+   {
+    "name": "워커 6",
+    "start": 1798597036.2998085,
+    "end": 1798597055.702079,
+    "tokens": 4569
+   },
+   {
+    "name": "종합",
+    "start": 1798597073.0804255,
+    "end": 1798597096.947173,
+    "tokens": 5684
+   }
+  ],
+  "findings": [
+   {
+    "jd_id": 6,
+    "verdict": "충족",
+    "evidence": [
+     "영화·시리즈 VFX 회사에서 6년간 크리처와 디지털 더블의 리깅과 CFX를 담당했습니다.",
+     "### 가상VFX스튜디오 A | 리깅 & CFX 아티스트 | 2022.03 ~ 현재",
+     "- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작",
+     "### 가상VFX스튜디오 B | 주니어 리깅 아티스트 | 2020.01 ~ 2022.02",
+     "- TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업",
+     "Maya, Houdini, Python, PyMEL, OpenMaya, Vellum, nCloth, ShotGrid"
+    ],
+    "transfer": "영화·시리즈 VFX의 캐릭터 리깅 실무가 6년으로 명시되어 있고, 장편 영화에서 바디·페이셜 리그를 실제 제작했다. 게임 실무 경력은 아니지만 JD의 ‘게임 또는 영상’ 조건에서 영상 분야 캐릭터 리깅 경력 3년 이상을 직접 충족한다. 다만 오프라인 렌더용 VFX 리그는 고품질 변형과 샷 단위 요구에 맞추는 반면, 게임의 실시간 리그는 엔진 실행 성능·런타임 제약을 함께 고려한다는 차이는 별도로 보완해야 한다.",
+    "gap": "영상 VFX 리깅 경력은 충분하나, 이력서상 게임 상용 프로젝트에서의 캐릭터 리깅 경력이나 실시간 엔진 제약을 반영한 리그 산출물은 확인되지 않는다.",
+    "action": "4주 안에 UE5 개인 프로젝트의 이족 보행 캐릭터 1종을 대상으로 바디 컨트롤·페이셜 컨트롤·스키닝·corrective blendshape가 포함된 리그 데모를 제작하고, 리그 컨트롤 시연 영상 1개(3분 이내), 애니메이션 재생 영상 1개, 리그 구성 문서 1개를 포트폴리오에 게시한다. 문서에는 본인의 오프라인 VFX 리그와 실시간 엔진용 리그의 제약 차이를 최소 3개 항목으로 비교해 명시한다.",
+    "questions": [
+     {
+      "question": "장편 영화 3편의 14종 캐릭터에서 본인이 직접 제작한 바디·페이셜 리그의 범위와, 변형 품질을 검수한 방식을 구체적으로 설명해 주세요.",
+      "answer_guide": "장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그를 제작한 사실을 중심으로 설명한다. TV 시리즈에서 수행한 스키닝 및 보조 변형(corrective blendshape) 작업도 함께 제시해 변형 작업 경험을 뒷받침한다."
+     },
+     {
+      "question": "VFX 오프라인 렌더용 리그 경험은 충분한데, 게임 런타임 환경의 성능·제약을 반영해 리그를 제작한 상용 경험은 무엇인가요?",
+      "answer_guide": "상용 게임 리깅 경험은 이력서에 없음을 명확히 밝힌다. 대신 Unreal Engine 5 개인 학습에서 Control Rig로 이족 보행 캐릭터 컨트롤을 만들고 걷기·달리기 State Machine을 구성한 경험을 제시한다. 오프라인 VFX와 실시간 엔진의 차이를 인지하고, 실시간용 산출물로 보완 중이라는 방향으로 답한다."
+     }
+    ],
+    "sources": []
+   },
+   {
+    "jd_id": 7,
+    "verdict": "충족",
+    "evidence": [
+     "- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축",
+     "- 리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성",
+     "Maya, Houdini, Python, PyMEL, OpenMaya, Vellum, nCloth, ShotGrid"
+    ],
+    "transfer": "VFX 오프라인 렌더 파이프라인에서 Maya 안의 리깅 제작·검수 반복 작업을 자동화한 직접 경험이다. 게임 애니메이션 TA에서도 DCC(Maya) 단계의 리그·애니메이션 제작 도구와 검증 도구로 이어질 수 있다. 다만 오프라인 렌더용 리그 제작 자동화는 런타임 제약, 프레임 예산, 엔진 데이터 검증을 함께 다루는 실시간 엔진 툴과 목적 및 검증 기준이 다르다.",
+    "gap": "cmds 사용은 이력서에 명시되어 있지 않으며, 툴의 배포 방식·버전 관리·버그 수정 등 유지보수 경험, 애니메이션 작업 자체를 지원한 Maya 툴의 사례도 확인되지 않는다.",
+    "action": "4주 안에 maya.cmds를 포함해 PyMEL·OpenMaya를 역할별로 사용한 애니메이션 리그 사전검수·베이크 보조 Maya 툴 1개를 Git 저장소에 공개한다. 설치 절차, 3개 이상 검증 규칙, 오류 메시지 5개 이상, 샘플 씬 2개, 실행 전후 처리시간 측정 1건을 README와 릴리스 노트에 남긴다.",
+    "questions": [
+     {
+      "question": "모듈형 오토 리깅 툴에서 PyMEL과 OpenMaya를 각각 어떤 작업에 사용했고, 10일에서 4일로 줄인 측정 기준은 무엇이었나요?",
+      "answer_guide": "장편 영화 3편의 크리처와 디지털 더블 캐릭터 14종 바디·페이셜 리그 제작 맥락에서, 이력서에 기재된 PyMEL·OpenMaya 기반 모듈형 오토 리깅 툴과 캐릭터당 제작 기간 10일→4일이라는 사실을 중심으로 설명한다. 이력서에 없는 구현 세부사항은 단정하지 않는다."
+     },
+     {
+      "question": "cmds 사용 및 툴 배포 후 버그 대응·버전 관리 경험이 명시되지 않았는데, 게임 팀의 실시간 파이프라인용 도구를 어떻게 안정적으로 운영하겠습니까?",
+      "answer_guide": "이력서상 Maya Python 검수 스크립트와 사내 리깅 툴 문서 작성 경험까지만 근거로 제시한다. 오프라인 VFX 리깅 툴과 실시간 엔진 툴은 검증 기준이 다름을 인정하고, cmds 기반 샘플 툴·문서·테스트 씬·릴리스 노트를 결과물로 보완하겠다고 답한다."
+     }
+    ],
+    "sources": [
+     "https://help.autodesk.com/cloudhelp/2022/ENU/Maya-SDK/Maya-Python-API/Maya-Python-API-1-0/Using-the-Maya-Python-API.html",
+     "https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/PyMel/index.html"
+    ]
+   },
+   {
+    "jd_id": 8,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+    ],
+    "transfer": "개인 프로젝트에서 Control Rig 적용과 걷기·달리기 State Machine 구성을 직접 수행했다. 다만 이력서에는 Animation Blueprint를 명시하거나, Control Rig를 Animation Blueprint의 Anim Graph에 연결한 사례가 없다. VFX의 오프라인 렌더용 리그·CFX 경험은 컨트롤 구조와 변형 품질의 기반이 되지만, 게임에서는 프레임 예산과 게임플레이 입력·상태 전이에 맞춰 실시간으로 평가되는 Animation Blueprint를 별도로 설계·검증해야 한다.",
+    "gap": "Animation Blueprint 활용 사례가 없고, State Machine도 ‘간단한 걷기·달리기’ 수준으로만 기재되어 있다. 전이 조건, Blend Space, 게임플레이 변수 연동, 실시간 성능 측정 및 Animation Blueprint 안에서의 Control Rig 연동 근거가 없다.",
+    "action": "2주 안에 UE5 샘플 이족 캐릭터로 Animation Blueprint 1개를 만들고, Idle/Walk/Run 3개 상태·최소 4개 전이·Speed 변수 기반 블렌딩을 구성한다. 기존 Control Rig를 Anim Graph에 연결해 발 접지 보정 1개를 구현하고, 60초 플레이 영상과 Animation Blueprint/Control Rig 그래프 캡처 3장을 포트폴리오에 남긴다.",
+    "questions": [
+     {
+      "question": "개인 프로젝트에서 Control Rig 컨트롤과 걷기·달리기 State Machine을 어떤 구조로 만들었고, 각 상태는 어떤 조건으로 전이했습니까?",
+      "answer_guide": "‘Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성’한 범위 안에서, 실제로 만든 컨트롤과 걷기·달리기 상태 구성 과정을 구체적으로 설명한다. 이력서에 없는 Blend Space·발 접지·게임플레이 코드 연동은 했다고 말하지 않는다."
+     },
+     {
+      "question": "Animation Blueprint를 실무에서 사용한 기록이 없는데, 오프라인 VFX 리그를 실시간 애니메이션 시스템으로 옮길 때 무엇이 달라진다고 보며 어떻게 검증하겠습니까?",
+      "answer_guide": "VFX에서 바디·페이셜 리그와 시뮬레이션을 제작한 경험을 기반으로, 오프라인 렌더에서는 샷 품질과 반복 수정에 초점을 둔 반면 실시간 엔진에서는 런타임 평가, 프레임 예산, 입력에 따른 상태 전이를 확인해야 한다고 설명한다. Animation Blueprint 연동 실무 경험은 없음을 분명히 하고 개인 프로젝트 보완 계획을 제시한다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/unreal-engine/state-machines-in-unreal-engine",
+     "https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-animation-blueprints-in-unreal-engine"
+    ]
+   },
+   {
+    "jd_id": 9,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업",
+     "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+    ],
+    "transfer": "VFX에서 수행한 스키닝은 본과 웨이트가 변형 품질에 미치는 영향을 다룬 인접 실무 경험이며, UE5 개인 프로젝트는 실시간 엔진에서 스켈레탈 캐릭터를 구동해 본 경험이다. 다만 오프라인 렌더용 리그는 변형 품질과 샷 작업을 우선할 수 있는 반면, 실시간 환경에서는 LOD별 활성 본·스킨 인플루언스·섹션/청크가 런타임 스키닝 및 드로우콜 비용에 영향을 주므로 별도 예산 설정과 프로파일링 검증이 필요하다.",
+    "gap": "이력서에는 대상 플랫폼, 본 개수 감축, 버텍스당 스킨 인플루언스 제한, LOD 생성·본 제거 작업이 없다. 또한 최적화 전후의 본/인플루언스/LOD 기준값, 프레임 시간·GPU 비용 등의 성능 지표와 Unreal에서의 검증 방법도 없다.",
+    "action": "2주 안에 UE5 샘플 이족 캐릭터 1종으로 PC 타깃 최적화 포트폴리오를 만든다. LOD 0~3 각각의 활성 본 수, 최대 스킨 인플루언스, 삼각형 수, LOD 전환 Screen Size를 표로 기록하고, LOD별 본 제거와 웨이트 정리 후 걷기·달리기·극단 포즈에서 변형을 캡처한다. 같은 카메라 거리와 캐릭터 20체 배치 조건에서 변경 전후 `ProfileGPU` 및 `stat GPUSkinCache` 결과를 캡처해 GPU skinning 관련 시간과 프레임 시간을 수치로 비교하며, 목표는 최대 인플루언스 8 이하 및 측정 GPU 비용 15% 이상 절감으로 설정한다.",
+    "questions": [
+     {
+      "question": "TV 시리즈 캐릭터 스키닝 작업에서 어떤 관절의 웨이트와 corrective blendshape를 어떤 기준으로 검수했고, 문제가 발견되면 어떻게 수정했습니까?",
+      "answer_guide": "이력서에 있는 “TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업”을 중심으로, 실제로 담당한 변형 검수·수정 범위만 설명한다. 실시간 최적화 수치나 엔진 검증을 수행했다고 확대하지 않는다."
+     },
+     {
+      "question": "UE5 개인 프로젝트에서 본 개수, 버텍스당 스킨 인플루언스, LOD별 본 제거를 최적화한 수치와 `ProfileGPU` 같은 검증 결과를 제시할 수 있습니까?",
+      "answer_guide": "이력서상 UE5 프로젝트는 Control Rig와 걷기·달리기 State Machine 구성까지이므로, 최적화·프로파일링 실적은 없었다고 명확히 답한다. 대신 스키닝 실무와 UE5 기초 경험을 바탕으로 포트폴리오 보완 과제에서 LOD별 수치 및 성능 캡처를 만들 계획을 설명한다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/unreal-engine/skeletal-mesh-lods-in-unreal-engine?lang=en-US"
+    ]
+   },
+   {
+    "jd_id": 11,
+    "verdict": "부족",
+    "evidence": [],
+    "transfer": "",
+    "gap": "이력서에는 모션 캡처의 소스 데이터(예: FBX/BVH) 반입, 노이즈·발 미끄러짐·관절 회전 등의 클린업/보정, 루프 처리, 그리고 서로 다른 스켈레톤 또는 캐릭터 사이의 리타기팅을 수행한 사례와 결과물이 없다. Control Rig와 State Machine 개인 학습은 런타임 애니메이션 제어의 기초이지만, 모캡 정리·리타기팅 경험의 인접 실무 근거로는 충분하지 않다.",
+    "action": "4주 안에 공개 모션 캡처 FBX 클립 3개를 Maya에서 클린업(발 접지·루트 이동·관절 회전 보정)하고, 2개 캐릭터 스켈레톤으로 리타기팅한 뒤 UE5에서 걷기/달리기 루프 상태 머신으로 재생하는 데모를 제작한다. 전후 비교 영상 3개, 루프 오차(시작·끝 프레임의 루트 위치/회전 차이) 1cm·1° 이하를 기록한 작업 노트, 소스·타깃 스켈레톤 맵 문서를 포트폴리오에 남긴다.",
+    "questions": [
+     {
+      "question": "모션 캡처 클립을 어떤 소스 형식으로 받아 어떤 문제를 클린업했고, 최종 캐릭터에 적용하기까지의 과정을 설명해 주세요.",
+      "answer_guide": "이력서에는 모션 캡처 클린업 또는 리타기팅 수행 사실이 없으므로, 수행했다고 답하지 않는다. 대신 개인 프로젝트에서 한 범위인 “Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)”을 명확히 구분하고, 보완 프로젝트의 실제 결과물로 답변을 준비한다."
+     },
+     {
+      "question": "서로 다른 비율과 본 구조를 가진 캐릭터로 리타기팅할 때 발 미끄러짐, 루트 모션, 루프 불연속을 어떻게 검증하고 보정하겠습니까?",
+      "answer_guide": "이력서상 직접 리타기팅 사례는 없다. 영화·시리즈 VFX 리깅/CFX 경험을 모캡 실무 경험으로 과장하지 말고, 리그 제작 및 스키닝 경험과 UE5 Control Rig·State Machine 개인 학습을 바탕으로 보완 결과물에서 검증한 수치와 작업 노트를 제시하는 방식으로 준비한다."
+     }
+    ],
+    "sources": []
+   },
+   {
+    "jd_id": 12,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료",
+     "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+    ],
+    "transfer": "Vellum·nCloth로 의상·헤어 샷을 완료한 경험은 시뮬레이션 대상과 아티스트 관점의 세팅 경험으로 이어질 수 있고, UE5 개인 프로젝트는 런타임 캐릭터 환경에 대한 기초 진입점이다. 다만 VFX의 오프라인 샷 시뮬레이션은 프레임별 품질과 렌더 결과를 중심으로 반복 계산할 수 있는 반면, Chaos Cloth는 게임 실행 중 제한된 프레임 예산 안에서 충돌·물성·LOD 등을 조정하며 실시간으로 검증해야 한다. 따라서 Chaos Cloth를 직접 사용한 경력으로 말할 수는 없다.",
+    "gap": "Chaos Cloth 또는 다른 실시간 의상·헤어 솔루션 사용, UE 런타임에서의 의상·헤어 세팅, 충돌체·물성 파라미터 조정, 성능 측정·최적화 사례가 이력서에 없다. UE5 경험도 Control Rig와 State Machine에 한정되어 있다.",
+    "action": "4주 안에 UE5 Chaos Cloth 포트폴리오 1개를 만든다. 의상 1벌(망토 또는 스커트)을 Skeletal Mesh에 적용하고, Cloth Paint·충돌체·물성 값을 조정한 전/후 비교 영상 2개와 설정 캡처를 남긴다. 걷기·달리기 State Machine에서 테스트하고, 최소 2개 LOD 또는 품질 설정을 비교해 각 설정의 평균 FPS와 cloth simulation 비용(ms)을 30초 구간에서 기록한다. 헤어는 별도 단정으로 검증하지 말고, 결과물 범위를 의상 Chaos Cloth로 명확히 표기한다.",
+    "questions": [
+     {
+      "question": "Vellum과 nCloth로 완료한 의상·헤어 시뮬레이션 샷 120여 개에서, 의상 또는 헤어의 움직임을 어떤 기준으로 세팅하고 수정했습니까?",
+      "answer_guide": "이력서에 있는 “Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료” 경험 범위에서, 본인이 맡은 샷 작업과 수정 기준을 사실대로 설명한다. 이력서에 없는 Chaos Cloth 사용 경험이나 런타임 성능 수치를 덧붙이지 않는다."
+     },
+     {
+      "question": "오프라인 VFX 시뮬레이션 경험은 있지만 Chaos Cloth의 충돌·물성·성능 조정 실무 사례가 보이지 않는데, 실시간 환경의 프레임 예산 제약을 어떻게 검증하고 보완하겠습니까?",
+      "answer_guide": "오프라인 샷 시뮬레이션과 실시간 런타임의 차이를 인정하고, UE5 Control Rig·State Machine 개인 학습 경험을 바탕으로 Chaos Cloth 결과물을 제작해 걷기·달리기 상태에서 충돌과 품질을 확인하고 FPS·ms를 기록하겠다는 계획으로 답한다. 이미 실무 적용했다는 식으로 답하지 않는다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/unreal-engine/clothing-tool-in-unreal-engine?lang=en-US"
+    ]
+   },
+   {
+    "jd_id": 13,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축",
+     "- 리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성"
+    ],
+    "transfer": "PyMEL·OpenMaya 기반 오토 리깅 툴과 Maya Python 검수 자동화는 반복 작업을 도구화하고 DCC 애플리케이션 API에 연동한 직접 경험이다. 이는 Unreal의 Blueprint 또는 C++로 에디터·파이프라인 도구를 만드는 데 필요한 문제 정의, 자동화, 사용자 워크플로 설계 역량으로 이어질 수 있다. 그러나 Maya용 도구는 오프라인 VFX 제작 파이프라인에서 동작하며, Unreal 엔진 에셋·에디터·런타임과 연동되는 C++/Blueprint 툴 경험과는 다르다.",
+    "gap": "이력서에는 C++ 또는 Blueprint로 만든 결과물, Unreal Editor/에셋/런타임 연동, 툴의 사용자·기능·배포 방식이 없다. Control Rig 개인 프로젝트도 엔진 툴을 제작했다는 근거는 아니다.",
+    "action": "6주 안에 Blueprint Editor Utility Widget 1개 또는 C++ Editor 플러그인 1개를 제작해, Skeletal Mesh 20개를 대상으로 본 이름 규칙·필수 소켓·LOD 존재 여부를 일괄 검사하고 CSV 결과를 출력한다. 에디터 탭 실행 영상 2분, 검사 대상 20개와 통과/실패 건수가 보이는 CSV, 소스 저장소 링크를 포트폴리오에 남긴다.",
+    "questions": [
+     {
+      "question": "PyMEL·OpenMaya로 만든 모듈형 오토 리깅 툴은 어떤 사용자가 어느 단계에서 사용했고, 어떤 입력을 받아 어떤 결과를 만들었습니까?",
+      "answer_guide": "‘모듈형 오토 리깅 툴’을 개발했고 캐릭터당 리그 제작 기간을 ‘10일에서 4일로 단축’한 사실, 그리고 사내 리깅 툴 문서 작성·애니메이터 20명 대상 교육 경험을 중심으로 기능, 사용 맥락, 효과를 설명한다. 이력서에 없는 UI·배포 구조·Unreal 연동은 추정하지 않는다."
+     },
+     {
+      "question": "C++ 또는 Blueprint로 Unreal 엔진 툴을 만든 경험이 없는데, Maya 자동화 경험만으로 Unreal 에디터 도구의 자산 연동과 실시간 제약을 어떻게 보완하겠습니까?",
+      "answer_guide": "C++/Blueprint 기반 Unreal 툴 제작 경험은 없다고 명확히 답한다. Maya Python으로 리그 검수 자동화를 작성한 경험을 출발점으로 삼되, Unreal에서는 Editor Utility Widget 또는 C++ 플러그인으로 Skeletal Mesh 검수 결과를 남기는 결과물 중심 학습 계획을 제시한다. 오프라인 VFX 도구와 달리 엔진 에셋·에디터 워크플로 및 실시간 사용 맥락을 검증해야 함을 언급한다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/unreal-engine/editor-utility-widgets-in-unreal-engine?lang=en-US",
+     "https://dev.epicgames.com/community/learning/tutorials/owYv/unreal-engine-getting-started-with-editor-utility-blueprints"
+    ]
+   },
+   {
+    "jd_id": 14,
+    "verdict": "충족",
+    "evidence": [
+     "- 사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행"
+    ],
+    "transfer": "리깅 툴의 실제 사용자였던 애니메이터를 대상으로 사용 문서와 정기 교육을 제공한 직접 경험이다. 게임 애니메이션 TA에서도 아티스트가 DCC·엔진 툴을 올바르게 사용하도록 온보딩과 워크플로 교육을 설계하는 기반이 된다. 다만 VFX의 오프라인 렌더 제작 툴 교육 경험이므로, 실시간 엔진에서는 임포트·런타임 검증·성능 제약까지 포함한 교육으로 확장해야 한다.",
+    "gap": "문서의 구성·갱신 주기·버전 관리, 신규 입사자 온보딩, 교육 후 숙련도 측정, 상시 사용자 지원 또는 피드백 반영 사례는 이력서에서 확인되지 않는다.",
+    "action": "3주 안에 앞서 제작한 Maya 툴을 대상으로 설치·빠른 시작·오류 해결·FAQ를 포함한 사용자 가이드 1개와 20분 교육 영상 1개를 만든다. 신규 사용자 3명에게 테스트를 받아 설치 성공률 100%, 핵심 작업 완료율 80% 이상, 피드백 10건 이상을 기록하고 개정 이력 1회 이상을 남긴다.",
+    "questions": [
+     {
+      "question": "애니메이터 20명을 대상으로 한 분기별 교육에서 어떤 사용 문서를 만들었고, 교육 중 반복적으로 해결한 문제는 무엇이었나요?",
+      "answer_guide": "사내 리깅 툴 사용 문서를 작성했고 애니메이터 20명을 대상으로 분기별 교육을 진행했다는 이력서 사실을 중심으로 설명한다. 문서 목차나 특정 문의 사례는 이력서에 없으므로 추정해 말하지 않는다."
+     },
+     {
+      "question": "문서 갱신, 온보딩 성과 측정, 실시간 엔진의 런타임·성능 제약 교육 사례가 보이지 않는데 어떻게 보완하겠습니까?",
+      "answer_guide": "VFX 오프라인 렌더용 제작 툴 교육과 게임 실시간 워크플로 교육의 차이를 인정한다. 설치·오류 해결·FAQ 문서, 짧은 교육 영상, 사용자 테스트 완료율 및 피드백·개정 이력으로 보완하겠다는 계획을 제시한다."
+     }
+    ],
+    "sources": [
+     "https://help.autodesk.com/cloudhelp/2025/ENU/Maya-GettingStarted/files/GUID-4191EE54-4500-4FFC-BF29-BA6C1EAD9F58.htm"
+    ]
+   }
+  ],
+  "report": "# 이력서 갭 분석과 면접 대비\n\n## 갭 표\n\n| 요구 사항 | 판정 | 이력서 근거 | 갭 |\n| --- | --- | --- | --- |\n| 게임 또는 영상 분야 캐릭터 리깅 실무 경력 3년 이상 | 충족 | 영화·시리즈 VFX 회사에서 6년간 크리처와 디지털 더블의 리깅과 CFX를 담당했습니다. / ### 가상VFX스튜디오 A / 리깅 & CFX 아티스트 / 2022.03 ~ 현재 / - 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작 / ### 가상VFX스튜디오 B / 주니어 리깅 아티스트 / 2020.01 ~ 2022.02 / - TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업 / Maya, Houdini, Python, PyMEL, OpenMaya, Vellum, nCloth, ShotGrid | 영상 VFX 리깅 경력은 충분하나, 이력서상 게임 상용 프로젝트에서의 캐릭터 리깅 경력이나 실시간 엔진 제약을 반영한 리그 산출물은 확인되지 않는다. |\n| Maya Python(cmds, PyMEL, OpenMaya) 기반 리깅·애니메이션 툴 개발 경험 | 충족 | PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축 / - 리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성 / Maya, Houdini, Python, PyMEL, OpenMaya, Vellum, nCloth, ShotGrid | cmds 사용은 이력서에 명시되어 있지 않으며, 툴의 배포 방식·버전 관리·버그 수정 등 유지보수 경험, 애니메이션 작업 자체를 지원한 Maya 툴의 사례도 확인되지 않는다. |\n| Unreal Engine 애니메이션 시스템(Animation Blueprint, Control Rig, State Machine) 활용 경험 | 전환 가능 | Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월) | Animation Blueprint 활용 사례가 없고, State Machine도 ‘간단한 걷기·달리기’ 수준으로만 기재되어 있다. 전이 조건, Blend Space, 게임플레이 변수 연동, 실시간 성능 측정 및 Animation Blueprint 안에서의 Control Rig 연동 근거가 없다. |\n| 실시간 렌더링 환경에서 본 개수, 스킨 인플루언스, LOD를 최적화한 경험 | 전환 가능 | TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업 / - Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월) | 이력서에는 대상 플랫폼, 본 개수 감축, 버텍스당 스킨 인플루언스 제한, LOD 생성·본 제거 작업이 없다. 또한 최적화 전후의 본/인플루언스/LOD 기준값, 프레임 시간·GPU 비용 등의 성능 지표와 Unreal에서의 검증 방법도 없다. |\n| 모션 캡처 데이터 정리와 리타기팅 경험 | 부족 | - | 이력서에는 모션 캡처의 소스 데이터(예: FBX/BVH) 반입, 노이즈·발 미끄러짐·관절 회전 등의 클린업/보정, 루프 처리, 그리고 서로 다른 스켈레톤 또는 캐릭터 사이의 리타기팅을 수행한 사례와 결과물이 없다. Control Rig와 State Machine 개인 학습은 런타임 애니메이션 제어의 기초이지만, 모캡 정리·리타기팅 경험의 인접 실무 근거로는 충분하지 않다. |\n| Chaos Cloth 등 실시간 의상·헤어 시뮬레이션 경험 | 전환 가능 | Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료 / - Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월) | Chaos Cloth 또는 다른 실시간 의상·헤어 솔루션 사용, UE 런타임에서의 의상·헤어 세팅, 충돌체·물성 파라미터 조정, 성능 측정·최적화 사례가 이력서에 없다. UE5 경험도 Control Rig와 State Machine에 한정되어 있다. |\n| C++ 또는 Blueprint로 엔진 툴을 제작한 경험 | 전환 가능 | PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축 / - 리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성 | 이력서에는 C++ 또는 Blueprint로 만든 결과물, Unreal Editor/에셋/런타임 연동, 툴의 사용자·기능·배포 방식이 없다. Control Rig 개인 프로젝트도 엔진 툴을 제작했다는 근거는 아니다. |\n| 아티스트 대상 툴 문서화와 교육 경험 | 충족 | 사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행 | 문서의 구성·갱신 주기·버전 관리, 신규 입사자 온보딩, 교육 후 숙련도 측정, 상시 사용자 지원 또는 피드백 반영 사례는 이력서에서 확인되지 않는다. |\n\n## 전직 전략\n\n### 한 줄 진단\n- **지원은 가능하되, 게임 애니메이션 TA 포지션에는 ‘전환 지원’으로 접근해야 합니다.** 영상 VFX 리깅 6년, Maya Python 자동화, 교육 경험은 강점이지만, 가장 큰 걸림돌은 **UE5 실시간 애니메이션 파이프라인을 성능·모션 데이터·엔진 툴까지 묶어 검증한 결과물 부재**입니다.\n\n### 먼저 메울 갭 3개\n- **1순위: UE5 Animation Blueprint·Control Rig·리타기팅을 하나의 캐릭터 데모로 완성**\n  - 이 공고의 핵심 업무와 가장 직접적으로 맞닿아 있으며, 현재 경험은 걷기·달리기 State Machine 수준에 머뭅니다.\n  - Idle/Walk/Run 상태, Speed 기반 Blend Space, 전이 조건, Anim Graph 내 Control Rig 발 접지 보정, 두 스켈레톤 간 리타기팅을 하나의 데모에 연결해야 합니다.\n  - 공개 모캡 3개를 Maya에서 발 접지·루트 이동·관절 회전 중심으로 정리하고, UE5에서 루프 재생까지 검증합니다. 이 결과물은 부족 판정인 모캡 클린업·리타기팅 갭도 동시에 메웁니다.\n\n- **2순위: 실시간 스켈레탈 최적화와 측정 근거 확보**\n  - VFX 스키닝 경험을 게임 TA 역량으로 설득하려면 “변형을 잘 만든다”보다 **품질과 런타임 비용을 함께 관리한다**는 증거가 필요합니다.\n  - 동일 캐릭터에서 LOD 0~3, 활성 본 수, 최대 스킨 인플루언스, 삼각형 수, LOD 전환 기준을 정리하고, 극단 포즈 품질과 다수 캐릭터 배치 성능을 함께 비교합니다.\n  - `ProfileGPU`, `stat GPUSkinCache` 등 UE5 측정 결과를 남겨야 합니다. 목표 수치보다 중요한 것은 변경 전후 조건과 결과를 재현 가능하게 기록하는 것입니다.\n\n- **3순위: UE 에디터 검수 툴 1개 제작**\n  - Maya 자동화 역량은 이미 강하므로, 새로 C++를 넓게 학습하기보다 **Blueprint Editor Utility Widget으로 엔진 내 검수 워크플로를 구현**하는 편이 빠르고 설득력이 큽니다.\n  - Skeletal Mesh 일괄 검사 툴로 본 이름 규칙, 필수 소켓, LOD 유무를 검사하고 CSV를 출력합니다.\n  - 이는 엔진 툴 경험뿐 아니라, 기존의 리그 검수 자동화·문서화·교육 경험을 게임 파이프라인으로 연결하는 중심 결과물이 됩니다.\n  - Chaos Cloth는 후순위입니다. 의상 시뮬레이션 실무가 이미 120여 샷 있어 차별점은 되지만, 현재 가장 약한 실시간 애니메이션·최적화·엔진 툴보다 먼저 메울 갭은 아닙니다.\n\n### 이력서에서 앞세울 경험\n- **리깅 경력은 영상 VFX 경력을 숨기지 말고, 게임 캐릭터 기술 문제로 번역합니다.**\n  - 「영화·시리즈 VFX 회사에서 6년간 크리처와 디지털 더블의 리깅과 CFX를 담당했습니다.」\n  - 게임 TA식 표현: 영상 VFX 환경에서 크리처·디지털 더블의 바디 및 페이셜 리그, 스키닝, corrective blendshape를 담당하며 캐릭터 변형 품질과 애니메이터 작업성을 관리했습니다.\n\n- **자동화 성과는 가장 앞에 배치합니다.**\n  - 「PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축」\n  - 게임 TA식 표현: Maya Python, PyMEL, OpenMaya 기반 모듈형 오토 리깅 툴을 설계해 캐릭터 리그 제작 리드타임을 10일에서 4일로 단축했습니다.\n  - 「리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성」\n  - 게임 TA식 표현: 반복적인 리그 검수 기준을 Python 스크립트로 자동화해 제작 단계의 오류 확인 시간을 줄이고 일관된 에셋 검수 흐름을 지원했습니다.\n  - 단, 아직 이력서에는 `cmds` 사용이 명시되지 않았으므로, 실제로 활용한 뒤에만 Maya Python API 활용 범위를 확대해 적습니다.\n\n- **CFX 경험은 실시간 Chaos Cloth 경험으로 과장하지 않고, 물리 시뮬레이션 기반 역량으로 씁니다.**\n  - 「Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료」\n  - 게임 TA식 표현: Houdini Vellum과 Maya nCloth 기반 의상·헤어 시뮬레이션을 수행하며 충돌, 물성, 캐릭터 움직임에 따른 2차 모션 품질을 조정했습니다.\n  - Chaos Cloth는 결과물을 만든 뒤에만 UE5 Chaos Cloth 기반 실시간 의상 시뮬레이션 포트폴리오로 별도 기재합니다.\n\n- **문서화·교육 경험은 협업 역량이 아니라 ‘툴 도입 역량’으로 강조합니다.**\n  - 「사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행」\n  - 게임 TA식 표현: 리깅 툴 사용자 가이드를 작성하고 애니메이터 20명을 대상으로 정기 교육을 운영해 툴 사용과 제작 워크플로 정착을 지원했습니다.\n\n- **UE5 개인 학습은 범위를 정확히 제한합니다.**\n  - 「Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)」\n  - 현재 표현: UE5 개인 프로젝트에서 이족 보행 캐릭터용 Control Rig와 기본 걷기·달리기 State Machine을 구현했습니다.\n  - Animation Blueprint 연동, 리타기팅, LOD 최적화, Chaos Cloth, 에디터 툴은 구현·검증 전에는 경력처럼 쓰지 않습니다.\n\n### 면접에서 말할 전직 이유의 뼈대\n- **출발점:** 영상 VFX에서 고품질 캐릭터 리깅과 CFX를 수행하며, 캐릭터 품질은 아티스트의 작업 속도와 재사용 가능한 제작 구조에 의해 좌우된다는 점을 배웠습니다.\n- **전환 계기:** 오토 리깅과 검수 스크립트를 만들고 교육을 진행하면서, 개별 샷 작업보다 아티스트 전체의 반복 작업을 줄이고 파이프라인을 개선하는 일에 가장 큰 강점과 흥미가 있음을 확인했습니다.\n- **게임 TA를 선택한 이유:** 게임 애니메이션 TA는 리그 품질뿐 아니라 엔진 내 애니메이션 동작, 성능 제약, 에셋 검수, 사용자 툴까지 함께 다룬다는 점에서 기존의 리깅·자동화·교육 경험을 확장하기 적합한 역할이라고 판단했습니다.\n- **차이를 인식하는 태도:** 영상 VFX 리그 경험이 실시간 게임 경험과 동일하다고 생각하지 않습니다. 그래서 UE5에서 Animation Blueprint, Control Rig 연동, 모캡 리타기팅, LOD·스킨 인플루언스 최적화, 에디터 검수 툴을 결과물과 측정 지표로 검증하는 방향으로 전환 준비를 하고 있습니다.\n- **기여 방식:** 초기에는 Maya 기반 리깅 자동화와 에셋 검수, 아티스트 문서화·교육처럼 즉시 기여 가능한 영역을 맡고, 동시에 엔진 파이프라인 이해도를 빠르게 넓혀 DCC와 UE5 사이의 캐릭터 제작 흐름을 안정화하는 TA가 되겠습니다.\n\n## 항목별 준비\n\n### 게임 또는 영상 분야 캐릭터 리깅 실무 경력 3년 이상 (충족)\n\n- **이어지는 경험:** 영화·시리즈 VFX의 캐릭터 리깅 실무가 6년으로 명시되어 있고, 장편 영화에서 바디·페이셜 리그를 실제 제작했다. 게임 실무 경력은 아니지만 JD의 ‘게임 또는 영상’ 조건에서 영상 분야 캐릭터 리깅 경력 3년 이상을 직접 충족한다. 다만 오프라인 렌더용 VFX 리그는 고품질 변형과 샷 단위 요구에 맞추는 반면, 게임의 실시간 리그는 엔진 실행 성능·런타임 제약을 함께 고려한다는 차이는 별도로 보완해야 한다.\n- **보완 행동:** 4주 안에 UE5 개인 프로젝트의 이족 보행 캐릭터 1종을 대상으로 바디 컨트롤·페이셜 컨트롤·스키닝·corrective blendshape가 포함된 리그 데모를 제작하고, 리그 컨트롤 시연 영상 1개(3분 이내), 애니메이션 재생 영상 1개, 리그 구성 문서 1개를 포트폴리오에 게시한다. 문서에는 본인의 오프라인 VFX 리그와 실시간 엔진용 리그의 제약 차이를 최소 3개 항목으로 비교해 명시한다.\n- **예상 질문:** 장편 영화 3편의 14종 캐릭터에서 본인이 직접 제작한 바디·페이셜 리그의 범위와, 변형 품질을 검수한 방식을 구체적으로 설명해 주세요.\n  - 답변 방향: 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그를 제작한 사실을 중심으로 설명한다. TV 시리즈에서 수행한 스키닝 및 보조 변형(corrective blendshape) 작업도 함께 제시해 변형 작업 경험을 뒷받침한다.\n- **예상 질문:** VFX 오프라인 렌더용 리그 경험은 충분한데, 게임 런타임 환경의 성능·제약을 반영해 리그를 제작한 상용 경험은 무엇인가요?\n  - 답변 방향: 상용 게임 리깅 경험은 이력서에 없음을 명확히 밝힌다. 대신 Unreal Engine 5 개인 학습에서 Control Rig로 이족 보행 캐릭터 컨트롤을 만들고 걷기·달리기 State Machine을 구성한 경험을 제시한다. 오프라인 VFX와 실시간 엔진의 차이를 인지하고, 실시간용 산출물로 보완 중이라는 방향으로 답한다.\n\n### Maya Python(cmds, PyMEL, OpenMaya) 기반 리깅·애니메이션 툴 개발 경험 (충족)\n\n- **이어지는 경험:** VFX 오프라인 렌더 파이프라인에서 Maya 안의 리깅 제작·검수 반복 작업을 자동화한 직접 경험이다. 게임 애니메이션 TA에서도 DCC(Maya) 단계의 리그·애니메이션 제작 도구와 검증 도구로 이어질 수 있다. 다만 오프라인 렌더용 리그 제작 자동화는 런타임 제약, 프레임 예산, 엔진 데이터 검증을 함께 다루는 실시간 엔진 툴과 목적 및 검증 기준이 다르다.\n- **보완 행동:** 4주 안에 maya.cmds를 포함해 PyMEL·OpenMaya를 역할별로 사용한 애니메이션 리그 사전검수·베이크 보조 Maya 툴 1개를 Git 저장소에 공개한다. 설치 절차, 3개 이상 검증 규칙, 오류 메시지 5개 이상, 샘플 씬 2개, 실행 전후 처리시간 측정 1건을 README와 릴리스 노트에 남긴다.\n- **예상 질문:** 모듈형 오토 리깅 툴에서 PyMEL과 OpenMaya를 각각 어떤 작업에 사용했고, 10일에서 4일로 줄인 측정 기준은 무엇이었나요?\n  - 답변 방향: 장편 영화 3편의 크리처와 디지털 더블 캐릭터 14종 바디·페이셜 리그 제작 맥락에서, 이력서에 기재된 PyMEL·OpenMaya 기반 모듈형 오토 리깅 툴과 캐릭터당 제작 기간 10일→4일이라는 사실을 중심으로 설명한다. 이력서에 없는 구현 세부사항은 단정하지 않는다.\n- **예상 질문:** cmds 사용 및 툴 배포 후 버그 대응·버전 관리 경험이 명시되지 않았는데, 게임 팀의 실시간 파이프라인용 도구를 어떻게 안정적으로 운영하겠습니까?\n  - 답변 방향: 이력서상 Maya Python 검수 스크립트와 사내 리깅 툴 문서 작성 경험까지만 근거로 제시한다. 오프라인 VFX 리깅 툴과 실시간 엔진 툴은 검증 기준이 다름을 인정하고, cmds 기반 샘플 툴·문서·테스트 씬·릴리스 노트를 결과물로 보완하겠다고 답한다.\n- **참고:** <https://help.autodesk.com/cloudhelp/2022/ENU/Maya-SDK/Maya-Python-API/Maya-Python-API-1-0/Using-the-Maya-Python-API.html>, <https://help.autodesk.com/cloudhelp/2023/ENU/Maya-Tech-Docs/PyMel/index.html>\n\n### Unreal Engine 애니메이션 시스템(Animation Blueprint, Control Rig, State Machine) 활용 경험 (전환 가능)\n\n- **이어지는 경험:** 개인 프로젝트에서 Control Rig 적용과 걷기·달리기 State Machine 구성을 직접 수행했다. 다만 이력서에는 Animation Blueprint를 명시하거나, Control Rig를 Animation Blueprint의 Anim Graph에 연결한 사례가 없다. VFX의 오프라인 렌더용 리그·CFX 경험은 컨트롤 구조와 변형 품질의 기반이 되지만, 게임에서는 프레임 예산과 게임플레이 입력·상태 전이에 맞춰 실시간으로 평가되는 Animation Blueprint를 별도로 설계·검증해야 한다.\n- **보완 행동:** 2주 안에 UE5 샘플 이족 캐릭터로 Animation Blueprint 1개를 만들고, Idle/Walk/Run 3개 상태·최소 4개 전이·Speed 변수 기반 블렌딩을 구성한다. 기존 Control Rig를 Anim Graph에 연결해 발 접지 보정 1개를 구현하고, 60초 플레이 영상과 Animation Blueprint/Control Rig 그래프 캡처 3장을 포트폴리오에 남긴다.\n- **예상 질문:** 개인 프로젝트에서 Control Rig 컨트롤과 걷기·달리기 State Machine을 어떤 구조로 만들었고, 각 상태는 어떤 조건으로 전이했습니까?\n  - 답변 방향: ‘Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성’한 범위 안에서, 실제로 만든 컨트롤과 걷기·달리기 상태 구성 과정을 구체적으로 설명한다. 이력서에 없는 Blend Space·발 접지·게임플레이 코드 연동은 했다고 말하지 않는다.\n- **예상 질문:** Animation Blueprint를 실무에서 사용한 기록이 없는데, 오프라인 VFX 리그를 실시간 애니메이션 시스템으로 옮길 때 무엇이 달라진다고 보며 어떻게 검증하겠습니까?\n  - 답변 방향: VFX에서 바디·페이셜 리그와 시뮬레이션을 제작한 경험을 기반으로, 오프라인 렌더에서는 샷 품질과 반복 수정에 초점을 둔 반면 실시간 엔진에서는 런타임 평가, 프레임 예산, 입력에 따른 상태 전이를 확인해야 한다고 설명한다. Animation Blueprint 연동 실무 경험은 없음을 분명히 하고 개인 프로젝트 보완 계획을 제시한다.\n- **참고:** <https://dev.epicgames.com/documentation/unreal-engine/state-machines-in-unreal-engine>, <https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-animation-blueprints-in-unreal-engine>\n\n### 실시간 렌더링 환경에서 본 개수, 스킨 인플루언스, LOD를 최적화한 경험 (전환 가능)\n\n- **이어지는 경험:** VFX에서 수행한 스키닝은 본과 웨이트가 변형 품질에 미치는 영향을 다룬 인접 실무 경험이며, UE5 개인 프로젝트는 실시간 엔진에서 스켈레탈 캐릭터를 구동해 본 경험이다. 다만 오프라인 렌더용 리그는 변형 품질과 샷 작업을 우선할 수 있는 반면, 실시간 환경에서는 LOD별 활성 본·스킨 인플루언스·섹션/청크가 런타임 스키닝 및 드로우콜 비용에 영향을 주므로 별도 예산 설정과 프로파일링 검증이 필요하다.\n- **보완 행동:** 2주 안에 UE5 샘플 이족 캐릭터 1종으로 PC 타깃 최적화 포트폴리오를 만든다. LOD 0~3 각각의 활성 본 수, 최대 스킨 인플루언스, 삼각형 수, LOD 전환 Screen Size를 표로 기록하고, LOD별 본 제거와 웨이트 정리 후 걷기·달리기·극단 포즈에서 변형을 캡처한다. 같은 카메라 거리와 캐릭터 20체 배치 조건에서 변경 전후 `ProfileGPU` 및 `stat GPUSkinCache` 결과를 캡처해 GPU skinning 관련 시간과 프레임 시간을 수치로 비교하며, 목표는 최대 인플루언스 8 이하 및 측정 GPU 비용 15% 이상 절감으로 설정한다.\n- **예상 질문:** TV 시리즈 캐릭터 스키닝 작업에서 어떤 관절의 웨이트와 corrective blendshape를 어떤 기준으로 검수했고, 문제가 발견되면 어떻게 수정했습니까?\n  - 답변 방향: 이력서에 있는 “TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업”을 중심으로, 실제로 담당한 변형 검수·수정 범위만 설명한다. 실시간 최적화 수치나 엔진 검증을 수행했다고 확대하지 않는다.\n- **예상 질문:** UE5 개인 프로젝트에서 본 개수, 버텍스당 스킨 인플루언스, LOD별 본 제거를 최적화한 수치와 `ProfileGPU` 같은 검증 결과를 제시할 수 있습니까?\n  - 답변 방향: 이력서상 UE5 프로젝트는 Control Rig와 걷기·달리기 State Machine 구성까지이므로, 최적화·프로파일링 실적은 없었다고 명확히 답한다. 대신 스키닝 실무와 UE5 기초 경험을 바탕으로 포트폴리오 보완 과제에서 LOD별 수치 및 성능 캡처를 만들 계획을 설명한다.\n- **참고:** <https://dev.epicgames.com/documentation/unreal-engine/skeletal-mesh-lods-in-unreal-engine?lang=en-US>\n\n### 모션 캡처 데이터 정리와 리타기팅 경험 (부족)\n\n- **보완 행동:** 4주 안에 공개 모션 캡처 FBX 클립 3개를 Maya에서 클린업(발 접지·루트 이동·관절 회전 보정)하고, 2개 캐릭터 스켈레톤으로 리타기팅한 뒤 UE5에서 걷기/달리기 루프 상태 머신으로 재생하는 데모를 제작한다. 전후 비교 영상 3개, 루프 오차(시작·끝 프레임의 루트 위치/회전 차이) 1cm·1° 이하를 기록한 작업 노트, 소스·타깃 스켈레톤 맵 문서를 포트폴리오에 남긴다.\n- **예상 질문:** 모션 캡처 클립을 어떤 소스 형식으로 받아 어떤 문제를 클린업했고, 최종 캐릭터에 적용하기까지의 과정을 설명해 주세요.\n  - 답변 방향: 이력서에는 모션 캡처 클린업 또는 리타기팅 수행 사실이 없으므로, 수행했다고 답하지 않는다. 대신 개인 프로젝트에서 한 범위인 “Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)”을 명확히 구분하고, 보완 프로젝트의 실제 결과물로 답변을 준비한다.\n- **예상 질문:** 서로 다른 비율과 본 구조를 가진 캐릭터로 리타기팅할 때 발 미끄러짐, 루트 모션, 루프 불연속을 어떻게 검증하고 보정하겠습니까?\n  - 답변 방향: 이력서상 직접 리타기팅 사례는 없다. 영화·시리즈 VFX 리깅/CFX 경험을 모캡 실무 경험으로 과장하지 말고, 리그 제작 및 스키닝 경험과 UE5 Control Rig·State Machine 개인 학습을 바탕으로 보완 결과물에서 검증한 수치와 작업 노트를 제시하는 방식으로 준비한다.\n\n### Chaos Cloth 등 실시간 의상·헤어 시뮬레이션 경험 (전환 가능)\n\n- **이어지는 경험:** Vellum·nCloth로 의상·헤어 샷을 완료한 경험은 시뮬레이션 대상과 아티스트 관점의 세팅 경험으로 이어질 수 있고, UE5 개인 프로젝트는 런타임 캐릭터 환경에 대한 기초 진입점이다. 다만 VFX의 오프라인 샷 시뮬레이션은 프레임별 품질과 렌더 결과를 중심으로 반복 계산할 수 있는 반면, Chaos Cloth는 게임 실행 중 제한된 프레임 예산 안에서 충돌·물성·LOD 등을 조정하며 실시간으로 검증해야 한다. 따라서 Chaos Cloth를 직접 사용한 경력으로 말할 수는 없다.\n- **보완 행동:** 4주 안에 UE5 Chaos Cloth 포트폴리오 1개를 만든다. 의상 1벌(망토 또는 스커트)을 Skeletal Mesh에 적용하고, Cloth Paint·충돌체·물성 값을 조정한 전/후 비교 영상 2개와 설정 캡처를 남긴다. 걷기·달리기 State Machine에서 테스트하고, 최소 2개 LOD 또는 품질 설정을 비교해 각 설정의 평균 FPS와 cloth simulation 비용(ms)을 30초 구간에서 기록한다. 헤어는 별도 단정으로 검증하지 말고, 결과물 범위를 의상 Chaos Cloth로 명확히 표기한다.\n- **예상 질문:** Vellum과 nCloth로 완료한 의상·헤어 시뮬레이션 샷 120여 개에서, 의상 또는 헤어의 움직임을 어떤 기준으로 세팅하고 수정했습니까?\n  - 답변 방향: 이력서에 있는 “Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료” 경험 범위에서, 본인이 맡은 샷 작업과 수정 기준을 사실대로 설명한다. 이력서에 없는 Chaos Cloth 사용 경험이나 런타임 성능 수치를 덧붙이지 않는다.\n- **예상 질문:** 오프라인 VFX 시뮬레이션 경험은 있지만 Chaos Cloth의 충돌·물성·성능 조정 실무 사례가 보이지 않는데, 실시간 환경의 프레임 예산 제약을 어떻게 검증하고 보완하겠습니까?\n  - 답변 방향: 오프라인 샷 시뮬레이션과 실시간 런타임의 차이를 인정하고, UE5 Control Rig·State Machine 개인 학습 경험을 바탕으로 Chaos Cloth 결과물을 제작해 걷기·달리기 상태에서 충돌과 품질을 확인하고 FPS·ms를 기록하겠다는 계획으로 답한다. 이미 실무 적용했다는 식으로 답하지 않는다.\n- **참고:** <https://dev.epicgames.com/documentation/unreal-engine/clothing-tool-in-unreal-engine?lang=en-US>\n\n### C++ 또는 Blueprint로 엔진 툴을 제작한 경험 (전환 가능)\n\n- **이어지는 경험:** PyMEL·OpenMaya 기반 오토 리깅 툴과 Maya Python 검수 자동화는 반복 작업을 도구화하고 DCC 애플리케이션 API에 연동한 직접 경험이다. 이는 Unreal의 Blueprint 또는 C++로 에디터·파이프라인 도구를 만드는 데 필요한 문제 정의, 자동화, 사용자 워크플로 설계 역량으로 이어질 수 있다. 그러나 Maya용 도구는 오프라인 VFX 제작 파이프라인에서 동작하며, Unreal 엔진 에셋·에디터·런타임과 연동되는 C++/Blueprint 툴 경험과는 다르다.\n- **보완 행동:** 6주 안에 Blueprint Editor Utility Widget 1개 또는 C++ Editor 플러그인 1개를 제작해, Skeletal Mesh 20개를 대상으로 본 이름 규칙·필수 소켓·LOD 존재 여부를 일괄 검사하고 CSV 결과를 출력한다. 에디터 탭 실행 영상 2분, 검사 대상 20개와 통과/실패 건수가 보이는 CSV, 소스 저장소 링크를 포트폴리오에 남긴다.\n- **예상 질문:** PyMEL·OpenMaya로 만든 모듈형 오토 리깅 툴은 어떤 사용자가 어느 단계에서 사용했고, 어떤 입력을 받아 어떤 결과를 만들었습니까?\n  - 답변 방향: ‘모듈형 오토 리깅 툴’을 개발했고 캐릭터당 리그 제작 기간을 ‘10일에서 4일로 단축’한 사실, 그리고 사내 리깅 툴 문서 작성·애니메이터 20명 대상 교육 경험을 중심으로 기능, 사용 맥락, 효과를 설명한다. 이력서에 없는 UI·배포 구조·Unreal 연동은 추정하지 않는다.\n- **예상 질문:** C++ 또는 Blueprint로 Unreal 엔진 툴을 만든 경험이 없는데, Maya 자동화 경험만으로 Unreal 에디터 도구의 자산 연동과 실시간 제약을 어떻게 보완하겠습니까?\n  - 답변 방향: C++/Blueprint 기반 Unreal 툴 제작 경험은 없다고 명확히 답한다. Maya Python으로 리그 검수 자동화를 작성한 경험을 출발점으로 삼되, Unreal에서는 Editor Utility Widget 또는 C++ 플러그인으로 Skeletal Mesh 검수 결과를 남기는 결과물 중심 학습 계획을 제시한다. 오프라인 VFX 도구와 달리 엔진 에셋·에디터 워크플로 및 실시간 사용 맥락을 검증해야 함을 언급한다.\n- **참고:** <https://dev.epicgames.com/documentation/unreal-engine/editor-utility-widgets-in-unreal-engine?lang=en-US>, <https://dev.epicgames.com/community/learning/tutorials/owYv/unreal-engine-getting-started-with-editor-utility-blueprints>\n\n### 아티스트 대상 툴 문서화와 교육 경험 (충족)\n\n- **이어지는 경험:** 리깅 툴의 실제 사용자였던 애니메이터를 대상으로 사용 문서와 정기 교육을 제공한 직접 경험이다. 게임 애니메이션 TA에서도 아티스트가 DCC·엔진 툴을 올바르게 사용하도록 온보딩과 워크플로 교육을 설계하는 기반이 된다. 다만 VFX의 오프라인 렌더 제작 툴 교육 경험이므로, 실시간 엔진에서는 임포트·런타임 검증·성능 제약까지 포함한 교육으로 확장해야 한다.\n- **보완 행동:** 3주 안에 앞서 제작한 Maya 툴을 대상으로 설치·빠른 시작·오류 해결·FAQ를 포함한 사용자 가이드 1개와 20분 교육 영상 1개를 만든다. 신규 사용자 3명에게 테스트를 받아 설치 성공률 100%, 핵심 작업 완료율 80% 이상, 피드백 10건 이상을 기록하고 개정 이력 1회 이상을 남긴다.\n- **예상 질문:** 애니메이터 20명을 대상으로 한 분기별 교육에서 어떤 사용 문서를 만들었고, 교육 중 반복적으로 해결한 문제는 무엇이었나요?\n  - 답변 방향: 사내 리깅 툴 사용 문서를 작성했고 애니메이터 20명을 대상으로 분기별 교육을 진행했다는 이력서 사실을 중심으로 설명한다. 문서 목차나 특정 문의 사례는 이력서에 없으므로 추정해 말하지 않는다.\n- **예상 질문:** 문서 갱신, 온보딩 성과 측정, 실시간 엔진의 런타임·성능 제약 교육 사례가 보이지 않는데 어떻게 보완하겠습니까?\n  - 답변 방향: VFX 오프라인 렌더용 제작 툴 교육과 게임 실시간 워크플로 교육의 차이를 인정한다. 설치·오류 해결·FAQ 문서, 짧은 교육 영상, 사용자 테스트 완료율 및 피드백·개정 이력으로 보완하겠다는 계획을 제시한다.\n- **참고:** <https://help.autodesk.com/cloudhelp/2025/ENU/Maya-GettingStarted/files/GUID-4191EE54-4500-4FFC-BF29-BA6C1EAD9F58.htm>",
+  "log": [
+   "① 기획: 워커 6명, 요구 사항 8개",
+   "② 워커 1 «캐릭터 리깅 실무 경력»: 검색 0번, 2,192토큰, 13초",
+   "② 워커 2 «Maya Python 툴 개발 및 아티스트 지원 경험»: 검색 2번, 6,262토큰, 31초",
+   "② 워커 3 «Unreal 애니메이션 시스템 및 엔진 툴 제작»: 검색 2번, 7,208토큰, 37초",
+   "② 워커 4 «실시간 캐릭터 최적화»: 검색 2번, 6,074토큰, 20초",
+   "② 워커 5 «모션 캡처 정리 및 리타기팅»: 검색 0번, 1,885토큰, 10초",
+   "② 워커 6 «실시간 의상·헤어 시뮬레이션»: 검색 1번, 4,569토큰, 19초",
+   "③ 점검: 통과",
+   "④ 종합: 판정 8개, 보고서 15,471자, 원문과 다른 인용 0곳"
+  ],
+  "seconds": 68.3865098953247,
+  "searches": 7,
+  "tokens": 35192,
+  "parallel": 6
+ },
+ "single": {
+  "lines": {
+   "1": "# [가상 공고] 애니메이션 테크니컬 아티스트 (언리얼 엔진 액션 RPG)",
+   "2": "## 담당 업무",
+   "3": "- 캐릭터 리그 제작과 애니메이션 파이프라인 관리",
+   "4": "- 애니메이터를 위한 Maya·Unreal 툴 개발과 유지 보수",
+   "5": "## 자격 요건",
+   "6": "- 게임 또는 영상 분야 캐릭터 리깅 실무 경력 3년 이상",
+   "7": "- Maya Python(cmds, PyMEL, OpenMaya) 기반 리깅·애니메이션 툴 개발 경험",
+   "8": "- Unreal Engine 애니메이션 시스템(Animation Blueprint, Control Rig, State Machine) 활용 경험",
+   "9": "- 실시간 렌더링 환경에서 본 개수, 스킨 인플루언스, LOD를 최적화한 경험",
+   "10": "## 우대 사항",
+   "11": "- 모션 캡처 데이터 정리와 리타기팅 경험",
+   "12": "- Chaos Cloth 등 실시간 의상·헤어 시뮬레이션 경험",
+   "13": "- C++ 또는 Blueprint로 엔진 툴을 제작한 경험",
+   "14": "- 아티스트 대상 툴 문서화와 교육 경험"
+  },
+  "findings": [
+   {
+    "jd_id": 6,
+    "verdict": "충족",
+    "evidence": [
+     "- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작"
+    ],
+    "transfer": "",
+    "gap": "",
+    "action": "지원 전 1주 안에 14종 중 공개 가능한 2종을 골라 리그 구조, 컨트롤 설계, 애니메이터 사용 사례를 각각 1페이지씩 정리한 포트폴리오 PDF 2페이지를 만든다.",
+    "questions": [
+     {
+      "question": "14종의 바디·페이셜 리그에서 본인이 설계·구현한 범위와 애니메이터 피드백을 반영한 사례를 설명해 주세요.",
+      "answer_guide": "「- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작」의 범위 안에서, 맡은 캐릭터 유형·리그 구성·검수 및 수정 과정을 구체적으로 설명한다."
+     },
+     {
+      "question": "영화용 리그 경험이 액션 RPG의 반복 플레이·입력 반응 요구와 충돌할 때 무엇을 먼저 검증하겠습니까?",
+      "answer_guide": "실시간 게임 런타임 검증 경험은 이력서에 없음을 분명히 하고, 리깅 실무 경험을 바탕으로 본 수, 스킨 인플루언스, LOD 및 엔진 내 동작을 우선 측정·검증하겠다고 답한다."
+     }
+    ],
+    "sources": []
+   },
+   {
+    "jd_id": 7,
+    "verdict": "충족",
+    "evidence": [
+     "- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축",
+     "- 리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성"
+    ],
+    "transfer": "",
+    "gap": "cmds 사용 경험은 이력서에 명시되어 있지 않다.",
+    "action": "지원 전 1주 안에 기존 검수 스크립트와 별도로 cmds·PyMEL·OpenMaya의 역할을 주석으로 구분한 Maya 리그 검수 데모 1개를 만들고, 샘플 캐릭터 2종에서 총 10개 검수 항목의 통과/실패 로그를 남긴다.",
+    "questions": [
+     {
+      "question": "모듈형 오토 리깅 툴에서 PyMEL과 OpenMaya를 각각 어떤 문제에 사용했고, 10일에서 4일로 줄인 측정 기준은 무엇이었습니까?",
+      "answer_guide": "「- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축」을 중심으로 도구의 입력·출력, 모듈화 범위, 기간 산정 방식을 설명한다."
+     },
+     {
+      "question": "cmds 중심의 기존 Maya 파이프라인을 유지보수해야 한다면, 이력서에 없는 cmds 경험을 어떻게 보완하겠습니까?",
+      "answer_guide": "cmds 실무 경력은 주장하지 말고, Maya Python 스크립트 작성 및 PyMEL·OpenMaya 도구 개발 경험을 근거로 작은 검수 도구를 제작·테스트해 API 사용성과 호환성을 확인하겠다고 답한다."
+     }
+    ],
+    "sources": []
+   },
+   {
+    "jd_id": 8,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+    ],
+    "transfer": "Control Rig와 걷기·달리기 State Machine을 실제 UE5 개인 학습 프로젝트에서 구성했으므로, 게임 애니메이션 그래프의 기초 자산을 다룬 경험으로 이어진다. 다만 이는 2개월 개인 학습이며 Animation Blueprint 활용은 이력서에 명시되지 않았다.",
+    "gap": "Animation Blueprint를 사용해 Control Rig와 State Machine을 연결·디버그한 경험, 그리고 상용 프로젝트 활용 경험이 없다.",
+    "action": "2주 안에 UE5 샘플 이족 캐릭터로 Animation Blueprint 1개를 만들고, Idle/Walk/Run 3상태와 Control Rig 노드 1개를 연결한다. 화면 녹화 3분, 그래프 스크린샷 2장, 전이 조건 3개를 Git 저장소에 남긴다.",
+    "questions": [
+     {
+      "question": "개인 프로젝트에서 Control Rig 컨트롤과 걷기·달리기 State Machine을 어떻게 구성했습니까?",
+      "answer_guide": "「- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)」의 범위에서 캐릭터, 컨트롤, 상태와 전이 로직을 설명한다."
+     },
+     {
+      "question": "Animation Blueprint에서 Control Rig를 어떤 순서로 평가하고, 상태 전이 오류는 어떻게 확인하겠습니까?",
+      "answer_guide": "Animation Blueprint 실무 경험은 없다고 밝히고, 개인 프로젝트의 Control Rig·State Machine 기반 위에 공식 문서와 재현 프로젝트로 연결 순서 및 전이 조건을 검증하겠다고 답한다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-animation-blueprints-in-unreal-engine",
+     "https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-unreal-engine"
+    ]
+   },
+   {
+    "jd_id": 9,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업"
+    ],
+    "transfer": "스키닝과 보조 변형 경험은 변형 품질과 스켈레탈 메시의 관계를 다룬 인접 경험이다. 그러나 오프라인 VFX의 샷 품질 기준은 프레임 예산 아래 반복 실행되는 실시간 엔진 최적화와 다르며, 본 수·인플루언스·LOD를 계측해 최적화한 근거는 없다.",
+    "gap": "실시간 렌더링 환경에서 본 개수, 스킨 인플루언스, LOD를 조정하고 성능·품질 결과를 비교한 경험이 없다.",
+    "action": "3주 안에 동일 캐릭터로 UE5 Skeletal Mesh LOD 3단계와 인플루언스 제한 2안(4/8)을 구성한다. 각 안의 본 수·LOD별 버텍스 수·애니메이션 재생 성능 수치 3종을 캡처해 전후 비교 1페이지를 완성한다.",
+    "questions": [
+     {
+      "question": "TV 시리즈 캐릭터의 스키닝과 corrective blendshape 작업에서 변형 문제를 어떤 기준으로 찾아 수정했습니까?",
+      "answer_guide": "「- TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업」에서 실제로 수행한 검수 기준과 수정 절차만 설명한다."
+     },
+     {
+      "question": "오프라인 렌더용 변형 품질과 실시간 액션 RPG용 스켈레탈 메시 최적화의 차이를 어떻게 다루겠습니까?",
+      "answer_guide": "오프라인 작업은 샷별 품질을 우선할 수 있지만 실시간 환경은 매 프레임 애니메이션·블렌드·IK·물리 비용을 함께 관리해야 한다고 구분한다. 엔진 최적화 실무는 없음을 밝히고, LOD·본 수·인플루언스를 수치로 비교하는 개인 검증 결과로 보완하겠다고 답한다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/unreal-engine/animation-optimization-in-unreal-engine?lang=en-US",
+     "https://dev.epicgames.com/documentation/unreal-engine/skin-weight-profiles-in-unreal-engine?lang=en-US"
+    ]
+   },
+   {
+    "jd_id": 11,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작",
+     "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+    ],
+    "transfer": "여러 캐릭터의 리그 제작과 UE5 이족 캐릭터 작업은 서로 다른 체형·스켈레톤 간 애니메이션 재사용을 학습할 기반이 된다. 다만 모션 캡처 데이터 정리나 리타기팅을 수행했다는 이력서 근거는 없다.",
+    "gap": "모션 캡처 클린업, 리타기팅 세팅, 결과 애니메이션의 발 미끄러짐·관절 변형 검수 경험이 없다.",
+    "action": "2주 안에 공개 모션 캡처 클립 2개를 UE5에서 서로 다른 비율의 이족 캐릭터 2종에 리타기팅한다. 리타기팅 전후 영상 4개와 발 미끄러짐·관절 변형 체크리스트 8항목을 저장소에 남긴다.",
+    "questions": [
+     {
+      "question": "14종의 캐릭터 리그를 제작할 때 체형이나 골격 차이로 인해 애니메이터 사용성이 달라진 사례가 있었습니까?",
+      "answer_guide": "「- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작」 경험에서 실제 캐릭터 차이와 리그 대응만 설명한다."
+     },
+     {
+      "question": "모션 캡처 클린업과 리타기팅 실무 경험이 없는 점을 입사 전 어떻게 검증 가능하게 보완하겠습니까?",
+      "answer_guide": "경험을 부풀리지 말고, UE5 개인 프로젝트 경험을 출발점으로 공개 모션 클립을 2개 캐릭터에 리타기팅하고 발 미끄러짐·관절 변형을 기록한 결과물을 제시하겠다고 답한다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/unreal-engine/animation-retargeting-in-unreal-engine?lang=en-US"
+    ]
+   },
+   {
+    "jd_id": 12,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료"
+    ],
+    "transfer": "Vellum·nCloth로 의상·헤어 시뮬레이션 샷을 완료한 경험은 시뮬레이션 세팅과 결과 검수에 직접 인접한다. 그러나 해당 작업은 오프라인 샷 시뮬레이션이고, Chaos Cloth의 인게임 파라미터·성능 제약을 다뤘다는 근거는 없다.",
+    "gap": "Chaos Cloth에서 의상 자산을 만들고 실시간으로 품질과 성능을 조절한 경험이 없다.",
+    "action": "3주 안에 UE5에서 의상 메시 1종에 Chaos Cloth를 적용하고, Cloth Paint 파라미터 3개를 바꾼 3개 프리셋을 만든다. 걷기·달리기 재생 영상 3개와 각 프리셋의 성능 캡처 1장씩을 포트폴리오에 남긴다.",
+    "questions": [
+     {
+      "question": "Vellum과 nCloth로 완료한 120여 개 샷에서 의상 또는 헤어 시뮬레이션 문제를 어떻게 해결했습니까?",
+      "answer_guide": "「- Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료」의 범위에서 사용 도구, 해결한 현상, 샷 납품 검수 과정을 설명한다."
+     },
+     {
+      "question": "왜 오프라인 Vellum·nCloth 경험만으로 Chaos Cloth 실무 경험을 주장할 수 없다고 보나요?",
+      "answer_guide": "오프라인 렌더는 샷 단위의 시뮬레이션 품질을 조정하는 환경이고, 실시간 Chaos Cloth는 게임 실행 중 프레임 예산과 인게임 상호작용 안에서 확인해야 한다는 차이를 명확히 말한다. Chaos Cloth 결과물로 별도 검증하겠다고 답한다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/unreal-engine/clothing-tool-in-unreal-engine?lang=en-US"
+    ]
+   },
+   {
+    "jd_id": 13,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축",
+     "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+    ],
+    "transfer": "아티스트 생산성을 위한 Maya 도구 개발과 UE5 내 Control Rig·State Machine 개인 프로젝트가 있어 엔진 도구 제작으로 확장할 인접 기반은 있다. 하지만 C++ 또는 Blueprint로 엔진 툴을 제작했다는 근거는 없다.",
+    "gap": "Blueprint 또는 C++로 아티스트가 반복 사용 가능한 엔진 도구를 설계·제작·배포한 경험이 없다.",
+    "action": "2주 안에 Blueprint Editor Utility Widget 1개로 선택한 Skeletal Mesh의 LOD·본 수·머티리얼 슬롯을 표시하는 검수 도구를 만든다. 5개 에셋에서 실행한 결과 CSV 1개, 사용 영상 2분, README 1개를 남긴다.",
+    "questions": [
+     {
+      "question": "오토 리깅 툴은 사용자의 어떤 반복 작업을 줄였고, 10일에서 4일 단축을 어떻게 확인했습니까?",
+      "answer_guide": "「- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축」을 근거로 사용자 문제, 기능 범위, 수치 산정 방식만 설명한다."
+     },
+     {
+      "question": "C++ 또는 Blueprint 엔진 툴 제작 경험이 없는데, 첫 엔진 도구의 범위와 검증 기준을 어떻게 정하겠습니까?",
+      "answer_guide": "C++·Blueprint 제작 경력은 없다고 분명히 하고, Maya 검수 자동화 경험을 전이해 한 가지 반복 검수 작업부터 Blueprint로 만들고 여러 에셋의 실행 로그와 사용자 문서로 검증하겠다고 답한다."
+     }
+    ],
+    "sources": []
+   },
+   {
+    "jd_id": 14,
+    "verdict": "충족",
+    "evidence": [
+     "- 사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행"
+    ],
+    "transfer": "",
+    "gap": "",
+    "action": "지원 전 1주 안에 기존 문서화 경험을 익명화한 형식으로, 새 UE5 애니메이션 도구의 설치·입력·오류 대응을 담은 README 1개와 5분 교육 영상 1개를 제작한다. 동료 또는 지인 2명에게 따라 하게 해 완료율 2/2를 기록한다.",
+    "questions": [
+     {
+      "question": "애니메이터 20명을 대상으로 한 분기별 교육에서 다룬 내용과, 교육 효과를 확인한 방식은 무엇입니까?",
+      "answer_guide": "「- 사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행」을 중심으로 문서 대상, 교육 구성, 수집한 질문이나 개선 사항을 사실 범위 안에서 설명한다."
+     },
+     {
+      "question": "Maya 중심 도구 문서를 Unreal 엔진 도구 문서로 바꿀 때, 현재 이력서에 없는 부분을 어떻게 메우겠습니까?",
+      "answer_guide": "언리얼 도구 문서화 경험은 없다고 밝히고, 기존의 사용자 문서·교육 경험을 적용해 설치, 사용 절차, 오류 재현, 검수 기준을 포함한 소규모 UE5 도구 문서와 교육 영상으로 검증하겠다고 답한다."
+     }
+    ],
+    "sources": []
+   }
+  ],
+  "first": [
+   {
+    "jd_id": 6,
+    "verdict": "충족",
+    "evidence": [
+     "- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작"
+    ],
+    "transfer": "",
+    "gap": "",
+    "action": "지원 전 1주 안에 14종 중 공개 가능한 2종을 골라 리그 구조, 컨트롤 설계, 애니메이터 사용 사례를 각각 1페이지씩 정리한 포트폴리오 PDF 2페이지를 만든다.",
+    "questions": [
+     {
+      "question": "14종의 바디·페이셜 리그에서 본인이 설계·구현한 범위와 애니메이터 피드백을 반영한 사례를 설명해 주세요.",
+      "answer_guide": "「- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작」의 범위 안에서, 맡은 캐릭터 유형·리그 구성·검수 및 수정 과정을 구체적으로 설명한다."
+     },
+     {
+      "question": "영화용 리그 경험이 액션 RPG의 반복 플레이·입력 반응 요구와 충돌할 때 무엇을 먼저 검증하겠습니까?",
+      "answer_guide": "실시간 게임 런타임 검증 경험은 이력서에 없음을 분명히 하고, 리깅 실무 경험을 바탕으로 본 수, 스킨 인플루언스, LOD 및 엔진 내 동작을 우선 측정·검증하겠다고 답한다."
+     }
+    ],
+    "sources": []
+   },
+   {
+    "jd_id": 7,
+    "verdict": "충족",
+    "evidence": [
+     "- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축",
+     "- 리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성"
+    ],
+    "transfer": "",
+    "gap": "cmds 사용 경험은 이력서에 명시되어 있지 않다.",
+    "action": "지원 전 1주 안에 기존 검수 스크립트와 별도로 cmds·PyMEL·OpenMaya의 역할을 주석으로 구분한 Maya 리그 검수 데모 1개를 만들고, 샘플 캐릭터 2종에서 총 10개 검수 항목의 통과/실패 로그를 남긴다.",
+    "questions": [
+     {
+      "question": "모듈형 오토 리깅 툴에서 PyMEL과 OpenMaya를 각각 어떤 문제에 사용했고, 10일에서 4일로 줄인 측정 기준은 무엇이었습니까?",
+      "answer_guide": "「- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축」을 중심으로 도구의 입력·출력, 모듈화 범위, 기간 산정 방식을 설명한다."
+     },
+     {
+      "question": "cmds 중심의 기존 Maya 파이프라인을 유지보수해야 한다면, 이력서에 없는 cmds 경험을 어떻게 보완하겠습니까?",
+      "answer_guide": "cmds 실무 경력은 주장하지 말고, Maya Python 스크립트 작성 및 PyMEL·OpenMaya 도구 개발 경험을 근거로 작은 검수 도구를 제작·테스트해 API 사용성과 호환성을 확인하겠다고 답한다."
+     }
+    ],
+    "sources": []
+   },
+   {
+    "jd_id": 8,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+    ],
+    "transfer": "Control Rig와 걷기·달리기 State Machine을 실제 UE5 개인 학습 프로젝트에서 구성했으므로, 게임 애니메이션 그래프의 기초 자산을 다룬 경험으로 이어진다. 다만 이는 2개월 개인 학습이며 Animation Blueprint 활용은 이력서에 명시되지 않았다.",
+    "gap": "Animation Blueprint를 사용해 Control Rig와 State Machine을 연결·디버그한 경험, 그리고 상용 프로젝트 활용 경험이 없다.",
+    "action": "2주 안에 UE5 샘플 이족 캐릭터로 Animation Blueprint 1개를 만들고, Idle/Walk/Run 3상태와 Control Rig 노드 1개를 연결한다. 화면 녹화 3분, 그래프 스크린샷 2장, 전이 조건 3개를 Git 저장소에 남긴다.",
+    "questions": [
+     {
+      "question": "개인 프로젝트에서 Control Rig 컨트롤과 걷기·달리기 State Machine을 어떻게 구성했습니까?",
+      "answer_guide": "「- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)」의 범위에서 캐릭터, 컨트롤, 상태와 전이 로직을 설명한다."
+     },
+     {
+      "question": "Animation Blueprint에서 Control Rig를 어떤 순서로 평가하고, 상태 전이 오류는 어떻게 확인하겠습니까?",
+      "answer_guide": "Animation Blueprint 실무 경험은 없다고 밝히고, 개인 프로젝트의 Control Rig·State Machine 기반 위에 공식 문서와 재현 프로젝트로 연결 순서 및 전이 조건을 검증하겠다고 답한다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-animation-blueprints-in-unreal-engine",
+     "https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-unreal-engine"
+    ]
+   },
+   {
+    "jd_id": 9,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업"
+    ],
+    "transfer": "스키닝과 보조 변형 경험은 변형 품질과 스켈레탈 메시의 관계를 다룬 인접 경험이다. 그러나 오프라인 VFX의 샷 품질 기준은 프레임 예산 아래 반복 실행되는 실시간 엔진 최적화와 다르며, 본 수·인플루언스·LOD를 계측해 최적화한 근거는 없다.",
+    "gap": "실시간 렌더링 환경에서 본 개수, 스킨 인플루언스, LOD를 조정하고 성능·품질 결과를 비교한 경험이 없다.",
+    "action": "3주 안에 동일 캐릭터로 UE5 Skeletal Mesh LOD 3단계와 인플루언스 제한 2안(4/8)을 구성한다. 각 안의 본 수·LOD별 버텍스 수·애니메이션 재생 성능 수치 3종을 캡처해 전후 비교 1페이지를 완성한다.",
+    "questions": [
+     {
+      "question": "TV 시리즈 캐릭터의 스키닝과 corrective blendshape 작업에서 변형 문제를 어떤 기준으로 찾아 수정했습니까?",
+      "answer_guide": "「- TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업」에서 실제로 수행한 검수 기준과 수정 절차만 설명한다."
+     },
+     {
+      "question": "오프라인 렌더용 변형 품질과 실시간 액션 RPG용 스켈레탈 메시 최적화의 차이를 어떻게 다루겠습니까?",
+      "answer_guide": "오프라인 작업은 샷별 품질을 우선할 수 있지만 실시간 환경은 매 프레임 애니메이션·블렌드·IK·물리 비용을 함께 관리해야 한다고 구분한다. 엔진 최적화 실무는 없음을 밝히고, LOD·본 수·인플루언스를 수치로 비교하는 개인 검증 결과로 보완하겠다고 답한다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/unreal-engine/animation-optimization-in-unreal-engine?lang=en-US",
+     "https://dev.epicgames.com/documentation/unreal-engine/skin-weight-profiles-in-unreal-engine?lang=en-US"
+    ]
+   },
+   {
+    "jd_id": 11,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작",
+     "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+    ],
+    "transfer": "여러 캐릭터의 리그 제작과 UE5 이족 캐릭터 작업은 서로 다른 체형·스켈레톤 간 애니메이션 재사용을 학습할 기반이 된다. 다만 모션 캡처 데이터 정리나 리타기팅을 수행했다는 이력서 근거는 없다.",
+    "gap": "모션 캡처 클린업, 리타기팅 세팅, 결과 애니메이션의 발 미끄러짐·관절 변형 검수 경험이 없다.",
+    "action": "2주 안에 공개 모션 캡처 클립 2개를 UE5에서 서로 다른 비율의 이족 캐릭터 2종에 리타기팅한다. 리타기팅 전후 영상 4개와 발 미끄러짐·관절 변형 체크리스트 8항목을 저장소에 남긴다.",
+    "questions": [
+     {
+      "question": "14종의 캐릭터 리그를 제작할 때 체형이나 골격 차이로 인해 애니메이터 사용성이 달라진 사례가 있었습니까?",
+      "answer_guide": "「- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작」 경험에서 실제 캐릭터 차이와 리그 대응만 설명한다."
+     },
+     {
+      "question": "모션 캡처 클린업과 리타기팅 실무 경험이 없는 점을 입사 전 어떻게 검증 가능하게 보완하겠습니까?",
+      "answer_guide": "경험을 부풀리지 말고, UE5 개인 프로젝트 경험을 출발점으로 공개 모션 클립을 2개 캐릭터에 리타기팅하고 발 미끄러짐·관절 변형을 기록한 결과물을 제시하겠다고 답한다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/unreal-engine/animation-retargeting-in-unreal-engine?lang=en-US"
+    ]
+   },
+   {
+    "jd_id": 12,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료"
+    ],
+    "transfer": "Vellum·nCloth로 의상·헤어 시뮬레이션 샷을 완료한 경험은 시뮬레이션 세팅과 결과 검수에 직접 인접한다. 그러나 해당 작업은 오프라인 샷 시뮬레이션이고, Chaos Cloth의 인게임 파라미터·성능 제약을 다뤘다는 근거는 없다.",
+    "gap": "Chaos Cloth에서 의상 자산을 만들고 실시간으로 품질과 성능을 조절한 경험이 없다.",
+    "action": "3주 안에 UE5에서 의상 메시 1종에 Chaos Cloth를 적용하고, Cloth Paint 파라미터 3개를 바꾼 3개 프리셋을 만든다. 걷기·달리기 재생 영상 3개와 각 프리셋의 성능 캡처 1장씩을 포트폴리오에 남긴다.",
+    "questions": [
+     {
+      "question": "Vellum과 nCloth로 완료한 120여 개 샷에서 의상 또는 헤어 시뮬레이션 문제를 어떻게 해결했습니까?",
+      "answer_guide": "「- Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료」의 범위에서 사용 도구, 해결한 현상, 샷 납품 검수 과정을 설명한다."
+     },
+     {
+      "question": "왜 오프라인 Vellum·nCloth 경험만으로 Chaos Cloth 실무 경험을 주장할 수 없다고 보나요?",
+      "answer_guide": "오프라인 렌더는 샷 단위의 시뮬레이션 품질을 조정하는 환경이고, 실시간 Chaos Cloth는 게임 실행 중 프레임 예산과 인게임 상호작용 안에서 확인해야 한다는 차이를 명확히 말한다. Chaos Cloth 결과물로 별도 검증하겠다고 답한다."
+     }
+    ],
+    "sources": [
+     "https://dev.epicgames.com/documentation/unreal-engine/clothing-tool-in-unreal-engine?lang=en-US"
+    ]
+   },
+   {
+    "jd_id": 13,
+    "verdict": "전환 가능",
+    "evidence": [
+     "- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축",
+     "- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)"
+    ],
+    "transfer": "아티스트 생산성을 위한 Maya 도구 개발과 UE5 내 Control Rig·State Machine 개인 프로젝트가 있어 엔진 도구 제작으로 확장할 인접 기반은 있다. 하지만 C++ 또는 Blueprint로 엔진 툴을 제작했다는 근거는 없다.",
+    "gap": "Blueprint 또는 C++로 아티스트가 반복 사용 가능한 엔진 도구를 설계·제작·배포한 경험이 없다.",
+    "action": "2주 안에 Blueprint Editor Utility Widget 1개로 선택한 Skeletal Mesh의 LOD·본 수·머티리얼 슬롯을 표시하는 검수 도구를 만든다. 5개 에셋에서 실행한 결과 CSV 1개, 사용 영상 2분, README 1개를 남긴다.",
+    "questions": [
+     {
+      "question": "오토 리깅 툴은 사용자의 어떤 반복 작업을 줄였고, 10일에서 4일 단축을 어떻게 확인했습니까?",
+      "answer_guide": "「- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축」을 근거로 사용자 문제, 기능 범위, 수치 산정 방식만 설명한다."
+     },
+     {
+      "question": "C++ 또는 Blueprint 엔진 툴 제작 경험이 없는데, 첫 엔진 도구의 범위와 검증 기준을 어떻게 정하겠습니까?",
+      "answer_guide": "C++·Blueprint 제작 경력은 없다고 분명히 하고, Maya 검수 자동화 경험을 전이해 한 가지 반복 검수 작업부터 Blueprint로 만들고 여러 에셋의 실행 로그와 사용자 문서로 검증하겠다고 답한다."
+     }
+    ],
+    "sources": []
+   },
+   {
+    "jd_id": 14,
+    "verdict": "충족",
+    "evidence": [
+     "- 사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행"
+    ],
+    "transfer": "",
+    "gap": "",
+    "action": "지원 전 1주 안에 기존 문서화 경험을 익명화한 형식으로, 새 UE5 애니메이션 도구의 설치·입력·오류 대응을 담은 README 1개와 5분 교육 영상 1개를 제작한다. 동료 또는 지인 2명에게 따라 하게 해 완료율 2/2를 기록한다.",
+    "questions": [
+     {
+      "question": "애니메이터 20명을 대상으로 한 분기별 교육에서 다룬 내용과, 교육 효과를 확인한 방식은 무엇입니까?",
+      "answer_guide": "「- 사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행」을 중심으로 문서 대상, 교육 구성, 수집한 질문이나 개선 사항을 사실 범위 안에서 설명한다."
+     },
+     {
+      "question": "Maya 중심 도구 문서를 Unreal 엔진 도구 문서로 바꿀 때, 현재 이력서에 없는 부분을 어떻게 메우겠습니까?",
+      "answer_guide": "언리얼 도구 문서화 경험은 없다고 밝히고, 기존의 사용자 문서·교육 경험을 적용해 설치, 사용 절차, 오류 재현, 검수 기준을 포함한 소규모 UE5 도구 문서와 교육 영상으로 검증하겠다고 답한다."
+     }
+    ],
+    "sources": []
+   }
+  ],
+  "checks": [],
+  "spans": [
+   {
+    "name": "단일",
+    "start": 1798597096.9501755,
+    "end": 1798597169.144502,
+    "tokens": 12520
+   }
+  ],
+  "report": "# 이력서 갭 분석과 면접 대비\n\n## 갭 표\n\n| 요구 사항 | 판정 | 이력서 근거 | 갭 |\n| --- | --- | --- | --- |\n| 게임 또는 영상 분야 캐릭터 리깅 실무 경력 3년 이상 | 충족 | 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작 | - |\n| Maya Python(cmds, PyMEL, OpenMaya) 기반 리깅·애니메이션 툴 개발 경험 | 충족 | PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축 / - 리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성 | cmds 사용 경험은 이력서에 명시되어 있지 않다. |\n| Unreal Engine 애니메이션 시스템(Animation Blueprint, Control Rig, State Machine) 활용 경험 | 전환 가능 | Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월) | Animation Blueprint를 사용해 Control Rig와 State Machine을 연결·디버그한 경험, 그리고 상용 프로젝트 활용 경험이 없다. |\n| 실시간 렌더링 환경에서 본 개수, 스킨 인플루언스, LOD를 최적화한 경험 | 전환 가능 | TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업 | 실시간 렌더링 환경에서 본 개수, 스킨 인플루언스, LOD를 조정하고 성능·품질 결과를 비교한 경험이 없다. |\n| 모션 캡처 데이터 정리와 리타기팅 경험 | 전환 가능 | 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작 / - Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월) | 모션 캡처 클린업, 리타기팅 세팅, 결과 애니메이션의 발 미끄러짐·관절 변형 검수 경험이 없다. |\n| Chaos Cloth 등 실시간 의상·헤어 시뮬레이션 경험 | 전환 가능 | Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료 | Chaos Cloth에서 의상 자산을 만들고 실시간으로 품질과 성능을 조절한 경험이 없다. |\n| C++ 또는 Blueprint로 엔진 툴을 제작한 경험 | 전환 가능 | PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축 / - Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월) | Blueprint 또는 C++로 아티스트가 반복 사용 가능한 엔진 도구를 설계·제작·배포한 경험이 없다. |\n| 아티스트 대상 툴 문서화와 교육 경험 | 충족 | 사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행 | - |\n\n## 전직 전략\n\n### 1. 한 줄 진단\n- 지금 지원은 가능하다. 6년의 VFX 리깅·CFX와 Maya 도구화, 문서화·교육은 강점이지만, 가장 큰 걸림돌은 **오프라인 VFX 결과물을 실시간 UE5 런타임 최적화·엔진 도구 경험으로 증명하지 못한 점**이다.\n\n### 2. 먼저 메울 갭 3개\n- **1순위: UE5 애니메이션 런타임 통합.** 「- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)」을 Animation Blueprint까지 확장한다. JD 핵심 시스템을 한 프로젝트에서 보여 줄 수 있다.\n- **2순위: 스켈레탈 메시 실시간 최적화.** 「- TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업」을 출발점으로 본 수·인플루언스·LOD의 전후 수치를 제시한다. 오프라인 리깅과 게임 TA의 차이를 가장 직접적으로 메운다.\n- **3순위: Chaos Cloth와 리타기팅.** 「- Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료」 및 리깅 경험을 UE5의 Chaos Cloth·모션 리타기팅 결과물로 전환한다. 두 우대 요건을 함께 보완할 수 있다.\n\n### 3. 이력서에서 앞세울 경험\n- 「- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축」은 **애니메이터·리거의 반복 작업을 자동화해 캐릭터 제작 리드타임을 60% 단축한 Maya 파이프라인 도구 개발**로 쓴다.\n- 「- 리그 검수 항목을 자동으로 확인하는 Maya Python 스크립트 작성」은 **아티스트 전달 전 리그 품질을 자동 검증하는 QA 도구 구축**으로 쓴다.\n- 「- 사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행」은 **아티스트 도구 온보딩 문서화 및 20명 대상 정기 교육 운영**으로 쓴다.\n- 「- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작」은 **다양한 체형의 캐릭터 14종에 대한 바디·페이셜 리그 제작 및 애니메이션 사용성 지원**으로 쓴다.\n- 단, VFX의 오프라인 렌더 작업을 실시간 최적화 경력으로 표현하지 않는다. UE5 결과물에는 실제 측정한 본 수·인플루언스·LOD·성능 수치만 기재한다.\n\n### 4. 면접에서 말할 전직 이유의 뼈대\n- 영화·시리즈 VFX에서 리그, 스키닝, 변형, CFX와 아티스트 도구화를 해 왔고, 특히 반복 작업을 줄이고 애니메이터가 쓰기 쉬운 도구를 만드는 일에 강점이 있다고 시작한다.\n- 게임 애니메이션 TA로 옮기려는 이유는 같은 캐릭터 기술을 샷 납품이 아니라 플레이 중 반복되는 애니메이션 품질·제작 효율 문제에 적용하고 싶어서라고 설명한다.\n- 오프라인 렌더는 샷별 품질을 충분한 계산 시간 안에서 완성하는 데 비중이 크고, 실시간 엔진은 프레임 예산 안에서 Animation Blueprint, 리그, 블렌딩, IK, 물리와 메시 비용을 함께 관리해야 한다는 차이를 스스로 인지하고 있다고 말한다.\n- 그래서 Control Rig·State Machine 개인 학습에 머물지 않고, Animation Blueprint 통합, LOD·인플루언스 계측, Chaos Cloth·리타기팅을 결과물과 수치로 보완 중이라는 순서로 마무리한다.\n\n## 항목별 준비\n\n### 게임 또는 영상 분야 캐릭터 리깅 실무 경력 3년 이상 (충족)\n\n- **보완 행동:** 지원 전 1주 안에 14종 중 공개 가능한 2종을 골라 리그 구조, 컨트롤 설계, 애니메이터 사용 사례를 각각 1페이지씩 정리한 포트폴리오 PDF 2페이지를 만든다.\n- **예상 질문:** 14종의 바디·페이셜 리그에서 본인이 설계·구현한 범위와 애니메이터 피드백을 반영한 사례를 설명해 주세요.\n  - 답변 방향: 「- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작」의 범위 안에서, 맡은 캐릭터 유형·리그 구성·검수 및 수정 과정을 구체적으로 설명한다.\n- **예상 질문:** 영화용 리그 경험이 액션 RPG의 반복 플레이·입력 반응 요구와 충돌할 때 무엇을 먼저 검증하겠습니까?\n  - 답변 방향: 실시간 게임 런타임 검증 경험은 이력서에 없음을 분명히 하고, 리깅 실무 경험을 바탕으로 본 수, 스킨 인플루언스, LOD 및 엔진 내 동작을 우선 측정·검증하겠다고 답한다.\n\n### Maya Python(cmds, PyMEL, OpenMaya) 기반 리깅·애니메이션 툴 개발 경험 (충족)\n\n- **보완 행동:** 지원 전 1주 안에 기존 검수 스크립트와 별도로 cmds·PyMEL·OpenMaya의 역할을 주석으로 구분한 Maya 리그 검수 데모 1개를 만들고, 샘플 캐릭터 2종에서 총 10개 검수 항목의 통과/실패 로그를 남긴다.\n- **예상 질문:** 모듈형 오토 리깅 툴에서 PyMEL과 OpenMaya를 각각 어떤 문제에 사용했고, 10일에서 4일로 줄인 측정 기준은 무엇이었습니까?\n  - 답변 방향: 「- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축」을 중심으로 도구의 입력·출력, 모듈화 범위, 기간 산정 방식을 설명한다.\n- **예상 질문:** cmds 중심의 기존 Maya 파이프라인을 유지보수해야 한다면, 이력서에 없는 cmds 경험을 어떻게 보완하겠습니까?\n  - 답변 방향: cmds 실무 경력은 주장하지 말고, Maya Python 스크립트 작성 및 PyMEL·OpenMaya 도구 개발 경험을 근거로 작은 검수 도구를 제작·테스트해 API 사용성과 호환성을 확인하겠다고 답한다.\n\n### Unreal Engine 애니메이션 시스템(Animation Blueprint, Control Rig, State Machine) 활용 경험 (전환 가능)\n\n- **이어지는 경험:** Control Rig와 걷기·달리기 State Machine을 실제 UE5 개인 학습 프로젝트에서 구성했으므로, 게임 애니메이션 그래프의 기초 자산을 다룬 경험으로 이어진다. 다만 이는 2개월 개인 학습이며 Animation Blueprint 활용은 이력서에 명시되지 않았다.\n- **보완 행동:** 2주 안에 UE5 샘플 이족 캐릭터로 Animation Blueprint 1개를 만들고, Idle/Walk/Run 3상태와 Control Rig 노드 1개를 연결한다. 화면 녹화 3분, 그래프 스크린샷 2장, 전이 조건 3개를 Git 저장소에 남긴다.\n- **예상 질문:** 개인 프로젝트에서 Control Rig 컨트롤과 걷기·달리기 State Machine을 어떻게 구성했습니까?\n  - 답변 방향: 「- Unreal Engine 5에서 Control Rig로 이족 보행 캐릭터의 컨트롤을 만들고 간단한 걷기·달리기 State Machine 구성 (개인 학습, 2개월)」의 범위에서 캐릭터, 컨트롤, 상태와 전이 로직을 설명한다.\n- **예상 질문:** Animation Blueprint에서 Control Rig를 어떤 순서로 평가하고, 상태 전이 오류는 어떻게 확인하겠습니까?\n  - 답변 방향: Animation Blueprint 실무 경험은 없다고 밝히고, 개인 프로젝트의 Control Rig·State Machine 기반 위에 공식 문서와 재현 프로젝트로 연결 순서 및 전이 조건을 검증하겠다고 답한다.\n- **참고:** <https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-animation-blueprints-in-unreal-engine>, <https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-unreal-engine>\n\n### 실시간 렌더링 환경에서 본 개수, 스킨 인플루언스, LOD를 최적화한 경험 (전환 가능)\n\n- **이어지는 경험:** 스키닝과 보조 변형 경험은 변형 품질과 스켈레탈 메시의 관계를 다룬 인접 경험이다. 그러나 오프라인 VFX의 샷 품질 기준은 프레임 예산 아래 반복 실행되는 실시간 엔진 최적화와 다르며, 본 수·인플루언스·LOD를 계측해 최적화한 근거는 없다.\n- **보완 행동:** 3주 안에 동일 캐릭터로 UE5 Skeletal Mesh LOD 3단계와 인플루언스 제한 2안(4/8)을 구성한다. 각 안의 본 수·LOD별 버텍스 수·애니메이션 재생 성능 수치 3종을 캡처해 전후 비교 1페이지를 완성한다.\n- **예상 질문:** TV 시리즈 캐릭터의 스키닝과 corrective blendshape 작업에서 변형 문제를 어떤 기준으로 찾아 수정했습니까?\n  - 답변 방향: 「- TV 시리즈 캐릭터의 스키닝과 보조 변형(corrective blendshape) 작업」에서 실제로 수행한 검수 기준과 수정 절차만 설명한다.\n- **예상 질문:** 오프라인 렌더용 변형 품질과 실시간 액션 RPG용 스켈레탈 메시 최적화의 차이를 어떻게 다루겠습니까?\n  - 답변 방향: 오프라인 작업은 샷별 품질을 우선할 수 있지만 실시간 환경은 매 프레임 애니메이션·블렌드·IK·물리 비용을 함께 관리해야 한다고 구분한다. 엔진 최적화 실무는 없음을 밝히고, LOD·본 수·인플루언스를 수치로 비교하는 개인 검증 결과로 보완하겠다고 답한다.\n- **참고:** <https://dev.epicgames.com/documentation/unreal-engine/animation-optimization-in-unreal-engine?lang=en-US>, <https://dev.epicgames.com/documentation/unreal-engine/skin-weight-profiles-in-unreal-engine?lang=en-US>\n\n### 모션 캡처 데이터 정리와 리타기팅 경험 (전환 가능)\n\n- **이어지는 경험:** 여러 캐릭터의 리그 제작과 UE5 이족 캐릭터 작업은 서로 다른 체형·스켈레톤 간 애니메이션 재사용을 학습할 기반이 된다. 다만 모션 캡처 데이터 정리나 리타기팅을 수행했다는 이력서 근거는 없다.\n- **보완 행동:** 2주 안에 공개 모션 캡처 클립 2개를 UE5에서 서로 다른 비율의 이족 캐릭터 2종에 리타기팅한다. 리타기팅 전후 영상 4개와 발 미끄러짐·관절 변형 체크리스트 8항목을 저장소에 남긴다.\n- **예상 질문:** 14종의 캐릭터 리그를 제작할 때 체형이나 골격 차이로 인해 애니메이터 사용성이 달라진 사례가 있었습니까?\n  - 답변 방향: 「- 장편 영화 3편에서 크리처와 디지털 더블 캐릭터 14종의 바디·페이셜 리그 제작」 경험에서 실제 캐릭터 차이와 리그 대응만 설명한다.\n- **예상 질문:** 모션 캡처 클린업과 리타기팅 실무 경험이 없는 점을 입사 전 어떻게 검증 가능하게 보완하겠습니까?\n  - 답변 방향: 경험을 부풀리지 말고, UE5 개인 프로젝트 경험을 출발점으로 공개 모션 클립을 2개 캐릭터에 리타기팅하고 발 미끄러짐·관절 변형을 기록한 결과물을 제시하겠다고 답한다.\n- **참고:** <https://dev.epicgames.com/documentation/unreal-engine/animation-retargeting-in-unreal-engine?lang=en-US>\n\n### Chaos Cloth 등 실시간 의상·헤어 시뮬레이션 경험 (전환 가능)\n\n- **이어지는 경험:** Vellum·nCloth로 의상·헤어 시뮬레이션 샷을 완료한 경험은 시뮬레이션 세팅과 결과 검수에 직접 인접한다. 그러나 해당 작업은 오프라인 샷 시뮬레이션이고, Chaos Cloth의 인게임 파라미터·성능 제약을 다뤘다는 근거는 없다.\n- **보완 행동:** 3주 안에 UE5에서 의상 메시 1종에 Chaos Cloth를 적용하고, Cloth Paint 파라미터 3개를 바꾼 3개 프리셋을 만든다. 걷기·달리기 재생 영상 3개와 각 프리셋의 성능 캡처 1장씩을 포트폴리오에 남긴다.\n- **예상 질문:** Vellum과 nCloth로 완료한 120여 개 샷에서 의상 또는 헤어 시뮬레이션 문제를 어떻게 해결했습니까?\n  - 답변 방향: 「- Houdini Vellum과 Maya nCloth로 의상과 헤어 시뮬레이션 샷 120여 개 완료」의 범위에서 사용 도구, 해결한 현상, 샷 납품 검수 과정을 설명한다.\n- **예상 질문:** 왜 오프라인 Vellum·nCloth 경험만으로 Chaos Cloth 실무 경험을 주장할 수 없다고 보나요?\n  - 답변 방향: 오프라인 렌더는 샷 단위의 시뮬레이션 품질을 조정하는 환경이고, 실시간 Chaos Cloth는 게임 실행 중 프레임 예산과 인게임 상호작용 안에서 확인해야 한다는 차이를 명확히 말한다. Chaos Cloth 결과물로 별도 검증하겠다고 답한다.\n- **참고:** <https://dev.epicgames.com/documentation/unreal-engine/clothing-tool-in-unreal-engine?lang=en-US>\n\n### C++ 또는 Blueprint로 엔진 툴을 제작한 경험 (전환 가능)\n\n- **이어지는 경험:** 아티스트 생산성을 위한 Maya 도구 개발과 UE5 내 Control Rig·State Machine 개인 프로젝트가 있어 엔진 도구 제작으로 확장할 인접 기반은 있다. 하지만 C++ 또는 Blueprint로 엔진 툴을 제작했다는 근거는 없다.\n- **보완 행동:** 2주 안에 Blueprint Editor Utility Widget 1개로 선택한 Skeletal Mesh의 LOD·본 수·머티리얼 슬롯을 표시하는 검수 도구를 만든다. 5개 에셋에서 실행한 결과 CSV 1개, 사용 영상 2분, README 1개를 남긴다.\n- **예상 질문:** 오토 리깅 툴은 사용자의 어떤 반복 작업을 줄였고, 10일에서 4일 단축을 어떻게 확인했습니까?\n  - 답변 방향: 「- PyMEL과 OpenMaya로 모듈형 오토 리깅 툴을 개발해 캐릭터당 리그 제작 기간을 10일에서 4일로 단축」을 근거로 사용자 문제, 기능 범위, 수치 산정 방식만 설명한다.\n- **예상 질문:** C++ 또는 Blueprint 엔진 툴 제작 경험이 없는데, 첫 엔진 도구의 범위와 검증 기준을 어떻게 정하겠습니까?\n  - 답변 방향: C++·Blueprint 제작 경력은 없다고 분명히 하고, Maya 검수 자동화 경험을 전이해 한 가지 반복 검수 작업부터 Blueprint로 만들고 여러 에셋의 실행 로그와 사용자 문서로 검증하겠다고 답한다.\n\n### 아티스트 대상 툴 문서화와 교육 경험 (충족)\n\n- **보완 행동:** 지원 전 1주 안에 기존 문서화 경험을 익명화한 형식으로, 새 UE5 애니메이션 도구의 설치·입력·오류 대응을 담은 README 1개와 5분 교육 영상 1개를 제작한다. 동료 또는 지인 2명에게 따라 하게 해 완료율 2/2를 기록한다.\n- **예상 질문:** 애니메이터 20명을 대상으로 한 분기별 교육에서 다룬 내용과, 교육 효과를 확인한 방식은 무엇입니까?\n  - 답변 방향: 「- 사내 리깅 툴 사용 문서를 작성하고 애니메이터 20명을 대상으로 분기별 교육 진행」을 중심으로 문서 대상, 교육 구성, 수집한 질문이나 개선 사항을 사실 범위 안에서 설명한다.\n- **예상 질문:** Maya 중심 도구 문서를 Unreal 엔진 도구 문서로 바꿀 때, 현재 이력서에 없는 부분을 어떻게 메우겠습니까?\n  - 답변 방향: 언리얼 도구 문서화 경험은 없다고 밝히고, 기존의 사용자 문서·교육 경험을 적용해 설치, 사용 절차, 오류 재현, 검수 기준을 포함한 소규모 UE5 도구 문서와 교육 영상으로 검증하겠다고 답한다.",
+  "searches": 3,
+  "budget": 7,
+  "tokens": 12520,
+  "seconds": 72.19532656669617
+ },
+ "metrics": {
+  "team": {
+   "요구 사항 수": 8,
+   "맞은 판정": 6,
+   "후한 판정": 2,
+   "박한 판정": 0,
+   "빠뜨린 요구 사항": 0,
+   "첫 결과의 인용 수": 17,
+   "원문과 일치한 인용": 17,
+   "점검에 걸린 수": 0,
+   "검색 횟수": 7,
+   "토큰": 35192,
+   "시간(초)": 68
+  },
+  "single": {
+   "요구 사항 수": 8,
+   "맞은 판정": 5,
+   "후한 판정": 3,
+   "박한 판정": 0,
+   "빠뜨린 요구 사항": 0,
+   "첫 결과의 인용 수": 11,
+   "원문과 일치한 인용": 11,
+   "점검에 걸린 수": 0,
+   "검색 횟수": 3,
+   "토큰": 12520,
+   "시간(초)": 72
+  }
+ }
+}
